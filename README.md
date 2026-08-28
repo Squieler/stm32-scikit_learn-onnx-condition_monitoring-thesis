@@ -15,7 +15,7 @@
 
 ---
 
-## 📌 Executive Summary & Abstract
+## Summary & Abstract
 
 Rolling element bearings are mission-critical components in industrial automation, turbomachinery, electric motors, and precision robotics. Unexpected bearing failure accounts for a substantial fraction of rotating machinery downtime, posing severe operational costs and safety hazards. While conventional condition monitoring relies heavily on frequency-domain transformations (such as the Fast Fourier Transform / FFT) that demand substantial computational throughput, cache, and memory buffers, this project designs and validates an **ultra-compact, low-latency, on-the-edge machine learning framework** that classifies bearing degradation states entirely from **statistical time-domain features** directly on a resource-constrained microcontroller.
 
@@ -29,7 +29,7 @@ Using high-frequency vibration accelerometer data (48 kHz) from the **Case Weste
 
 ---
 
-## 🚀 Key Results & Embedded Benchmarks
+## Results & Embedded Benchmarks
 
 | Metric | PC Python Baseline | ST Edge AI Host Validation | On-Target STM32H753ZI DUT (HIL) |
 | :--- | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ Using high-frequency vibration accelerometer data (48 kHz) from the **Case Weste
 
 ---
 
-## 📐 System Architecture & Workflow
+## System Architecture & Workflow
 
 The end-to-end framework bridges offline data processing, training, and model compression with deterministic online embedded execution.
 
@@ -66,7 +66,7 @@ flowchart LR
 
 ---
 
-## 🔬 Dataset & Preprocessing
+## Dataset & Preprocessing
 
 The experiments utilize the **Case Western Reserve University (CWRU) Bearing Data Center** benchmark dataset, acquired using an accelerometer positioned at the drive end (DE) housing at a **48 kHz** sampling frequency.
 
@@ -88,7 +88,7 @@ Continuous time-series signals are divided into discrete windows of **$N = 2048$
 
 ---
 
-## 📊 Time-Domain Feature Extraction & Selection
+## Time-Domain Feature Extraction & Selection
 
 ### 11 Candidate Statistical Features
 To bypass computationally intensive spectral analysis (FFT/Wavelets) on the microcontroller, 11 time-domain mathematical metrics were extracted:
@@ -145,7 +145,7 @@ Macro-average ROC-AUC: 0.9996 (Healthy: 1.00, IR: 0.9995, B: 0.9990, OR: 0.9999)
 
 ---
 
-## 💻 Embedded Firmware & STM32 Deployment
+## Embedded Firmware & STM32 Deployment
 
 The optimized model was converted to ONNX via `skl2onnx` and compiled into target C-code using **STMicroelectronics X-CUBE-AI (ST Edge AI Core v10.2.1)**.
 
@@ -205,7 +205,7 @@ void extract_features(const float *windowPtr, float *out_features) {
 
 ---
 
-## 🔁 Hardware-in-the-Loop (HIL) Validation Bench
+## Hardware-in-the-Loop (HIL) Validation Bench
 
 To rigorously prove that quantization and embedded C numerical implementations match the floating-point PC simulation exactly, a dedicated **Hardware-in-the-Loop (HIL)** validation testbench was designed.
 
@@ -260,8 +260,6 @@ HIL On-Device Verification Results:
 │   ├── models/                                # Exported ONNX models (gb_model.onnx, rf_model.onnx)
 │   ├── test/                                  # Preprocessed test sets (raw CSVs and labels)
 │   ├── plots/                                 # Generated evaluation figures
-│   └── gui/
-│       └── HILValidationGUI.exe               # Standalone Windows HIL GUI Executable
 └── firmware/                                  # Embedded C STM32 Firmware Project
     └── STM32H753ZI_CWRU_Embedded_ML/
         ├── Core/                              # main.c, ringbuffer.c, extract_features()
@@ -270,62 +268,6 @@ HIL On-Device Verification Results:
         ├── STM32H753ZITX_FLASH.ld             # Linker script
         └── CWRU_Project.ioc                   # STM32CubeMX hardware configuration
 ```
-
----
-
-## 🛠️ Getting Started & Reproduction Guide
-
-### 1. Python Environment Setup
-Install dependencies using `uv` (recommended) or standard `pip`:
-
-```bash
-# Clone the repository
-git clone https://github.com/abatuhan-gunaltay/edge-ml-bearing-condition-monitoring.git
-cd edge-ml-bearing-condition-monitoring/python
-
-# Using uv (fastest):
-uv sync
-
-# Or using standard pip:
-pip install -r pyproject.toml
-```
-
-To run the complete data import, feature extraction, FCBF analysis, model training, and ONNX export:
-```bash
-python main.py
-```
-
-### 2. Building & Flashing Firmware (STM32CubeIDE)
-1. Open **STM32CubeIDE** (v1.15.0 or later).
-2. Select **File > Import > Existing Projects into Workspace**.
-3. Browse to `firmware/STM32H753ZI_CWRU_Embedded_ML` and click **Finish**.
-4. Connect the **NUCLEO-H753ZI** development board via Micro-USB to the ST-LINK connector.
-5. Click **Build (Hammer Icon)** and ensure 0 errors / 0 warnings.
-6. Click **Run > Run As > STM32 Cortex-M C/C++ Application** to flash the target.
-
-### 3. Running Hardware-in-the-Loop (HIL) Validation
-1. Connect the board's **User USB port** to your PC (enumerates as a Virtual COM Port, e.g., `COM8` or `COM9`).
-2. Run the CLI validation script:
-   ```bash
-   python test_mcu.py
-   ```
-3. Or launch the standalone graphical application:
-   ```bash
-   ./gui/HILValidationGUI.exe
-   ```
-
----
-
-## 💰 Cost & Hardware Bill of Materials (BOM)
-
-| Component | Description | Quantity | Unit Price (TRY) |
-| :--- | :--- | :--- | :--- |
-| **STM32H753ZI Nucleo** | ARM Cortex-M7 480 MHz MCU Development Board | 1 | 2027.58 TRY |
-| **Micro-USB Cable** | High-speed data & power programming cable | 1 | 124.00 TRY |
-| **CWRU Dataset** | Case Western Reserve University Vibration Benchmark | — | Open-Access (0 TRY) |
-| **Python Libraries** | NumPy, SciPy, Scikit-learn, ONNX Runtime, PySerial | — | Open-Source (0 TRY) |
-| **STM32CubeIDE & X-CUBE-AI** | STMicroelectronics Embedded Toolchain | — | Free License (0 TRY) |
-| **Total Project Cost** | | | **2,151.58 TRY (~$65 USD)** |
 
 ---
 
@@ -352,4 +294,3 @@ If you use this repository, firmware, or methodology in your academic work, plea
 
 * **Ahmet Batuhan Günaltay** — Dokuz Eylül University, Electrical & Electronics Engineering
 * **Advisor:** Assoc. Prof. Dr. Özgür Tamer
-* Special thanks to **Dokuz Eylül University Electrical & Electronics Engineering Department**, **Solar Team Solaris**, and Assoc. Prof. Aytaç Gören for their support.
