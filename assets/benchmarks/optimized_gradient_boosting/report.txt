@@ -1,0 +1,55 @@
+---> Exported model to models/rf_model.onnx
+---> Exported model to models/gb_model.onnx
+[Random Forest Model] PASSED: ONNX predictions match sklearn predictions exactly on the test set.
+[Gradient Boosting Model] PASSED: ONNX predictions match sklearn predictions exactly on the test set.
+
+# ---- Random Forest Classification Metrics ---- #
+RF train Time: 722.14 ms
+RF prediction Time: 13.04 ms
+RF accuracy: 98.63%
+RF F1-Score: 0.9875
+RF classification report:
+               precision    recall  f1-score   support
+
+     Healthy       1.00      0.99      1.00       279
+          IR       0.97      1.00      0.98       560
+           B       0.99      0.97      0.98       564
+          OR       0.99      0.99      0.99       564
+
+    accuracy                           0.99      1967
+   macro avg       0.99      0.99      0.99      1967
+weighted avg       0.99      0.99      0.99      1967
+
+RF AUC-ROC: 0.9996
+Random Forest per-class AUC: {'Healthy': 1.0, 'IR': 0.9995, 'B': 0.999, 'OR': 0.9999}
+Random Forest macro-average AUC: 0.9996
+
+# ---- Gradient Boosting Classification Metrics ---- #
+GB train Time: 1116.65 ms
+GB prediction Time: 5.53 ms
+GB accuracy: 98.63%
+GB F1-Score: 0.9875
+GB classification:
+               precision    recall  f1-score   support
+
+     Healthy       1.00      0.99      1.00       279
+          IR       0.97      0.99      0.98       560
+           B       0.99      0.97      0.98       564
+          OR       0.99      0.99      0.99       564
+
+    accuracy                           0.99      1967
+   macro avg       0.99      0.99      0.99      1967
+weighted avg       0.99      0.99      0.99      1967
+
+GB AUC-ROC: 0.9996
+Gradient Boosting per-class AUC: {'Healthy': 1.0, 'IR': 0.9995, 'B': 0.999, 'OR': 0.9999}
+Gradient Boosting macro-average AUC: 0.9996
+
+
+
+# ---- FCBF Results ---- #
+Selected Features: ['Peak to Peak', 'Kurtosis', 'Skewness']
+Dropped Features: []
+
+# ---- Exporting CSV for ST Edge AI Tool ---- #
+---> Exported X_test_features.csv, y_test_labels.csv

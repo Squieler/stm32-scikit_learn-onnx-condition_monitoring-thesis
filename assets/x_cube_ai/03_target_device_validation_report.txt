@@ -1,0 +1,843 @@
+
+
+Building project 
+Generating project 
+Temporary project loaded 
+Temporary AI configuration done 
+Generating temporary project code 
+Building project 
+Picked up JAVA_TOOL_OPTIONS:  
+Picked up _JAVA_OPTIONS:  
+Create. 
+Opening 'mxAI713148784272300'. 
+15:47:15 **** Build of configuration Debug for project mxAI713148784272300 **** 
+make -j8 all  
+arm-none-eabi-gcc -mcpu=cortex-m7 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32h753zitx.d" -MT"Startup/startup_stm32h753zitx.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Startup/startup_stm32h753zitx.o" "../Startup/startup_stm32h753zitx.s" 
+arm-none-eabi-gcc "../Src/aiPbIO.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/aiPbIO.d" -MT"Src/aiPbIO.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/aiPbIO.o" 
+arm-none-eabi-gcc "../Src/aiPbMemRWServices.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/aiPbMemRWServices.d" -MT"Src/aiPbMemRWServices.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/aiPbMemRWServices.o" 
+arm-none-eabi-gcc "../Src/aiPbMgr.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/aiPbMgr.d" -MT"Src/aiPbMgr.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/aiPbMgr.o" 
+arm-none-eabi-gcc "../Src/aiTestHelper.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/aiTestHelper.d" -MT"Src/aiTestHelper.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/aiTestHelper.o" 
+arm-none-eabi-gcc "../Src/aiTestUtility.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/aiTestUtility.d" -MT"Src/aiTestUtility.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/aiTestUtility.o" 
+arm-none-eabi-gcc "../Src/aiValidation.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/aiValidation.d" -MT"Src/aiValidation.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/aiValidation.o" 
+arm-none-eabi-gcc "../Src/ai_device_adaptor.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/ai_device_adaptor.d" -MT"Src/ai_device_adaptor.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/ai_device_adaptor.o" 
+arm-none-eabi-gcc "../Src/app_x-cube-ai.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/app_x-cube-ai.d" -MT"Src/app_x-cube-ai.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/app_x-cube-ai.o" 
+arm-none-eabi-gcc "../Src/lc_print.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/lc_print.d" -MT"Src/lc_print.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/lc_print.o" 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/main.o" 
+arm-none-eabi-gcc "../Src/network.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/network.d" -MT"Src/network.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/network.o" 
+arm-none-eabi-gcc "../Src/network_data.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/network_data.d" -MT"Src/network_data.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/network_data.o" 
+arm-none-eabi-gcc "../Src/network_data_params.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/network_data_params.d" -MT"Src/network_data_params.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/network_data_params.o" 
+arm-none-eabi-gcc "../Src/pb_common.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/pb_common.d" -MT"Src/pb_common.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/pb_common.o" 
+arm-none-eabi-gcc "../Src/pb_decode.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/pb_decode.d" -MT"Src/pb_decode.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/pb_decode.o" 
+arm-none-eabi-gcc "../Src/pb_encode.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/pb_encode.d" -MT"Src/pb_encode.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/pb_encode.o" 
+arm-none-eabi-gcc "../Src/stm32h7xx_hal_msp.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/stm32h7xx_hal_msp.d" -MT"Src/stm32h7xx_hal_msp.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/stm32h7xx_hal_msp.o" 
+arm-none-eabi-gcc "../Src/stm32h7xx_it.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/stm32h7xx_it.d" -MT"Src/stm32h7xx_it.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/stm32h7xx_it.o" 
+arm-none-eabi-gcc "../Src/stm32msg.pb.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/stm32msg.pb.d" -MT"Src/stm32msg.pb.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/stm32msg.pb.o" 
+arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/syscalls.o" 
+arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/sysmem.o" 
+arm-none-eabi-gcc "../Src/system_stm32h7xx.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/system_stm32h7xx.d" -MT"Src/system_stm32h7xx.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Src/system_stm32h7xx.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.o" 
+arm-none-eabi-gcc "../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DUSE_PWR_LDO_SUPPLY -DUSE_HAL_DRIVER -DSTM32H753xx -c -I../Inc -I../Middlewares/ST/AI/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc -I../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.d" -MT"Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.o" 
+arm-none-eabi-gcc -o "mxAI713148784272300.elf" @"objects.list"  -l:NetworkRuntime1020_CM7_GCC.a -mcpu=cortex-m7 -T"C:\Users\batuh\STM32CubeIDE\workspace_2.2.0\mxAI713148784272300\STM32H753ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="mxAI713148784272300.map" -Wl,--gc-sections -static -L../Middlewares/ST/AI/Lib --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group 
+Finished building target: mxAI713148784272300.elf 
+  
+arm-none-eabi-size  mxAI713148784272300.elf  
+arm-none-eabi-objdump -h -S mxAI713148784272300.elf  > "mxAI713148784272300.list" 
+   text    data     bss     dec     hex filename 
+ 103536    1780   13908  119224   1d1b8 mxAI713148784272300.elf 
+Finished building: default.size.stdout 
+  
+Finished building: mxAI713148784272300.list 
+  
+ 
+15:47:31 Build Finished. 0 errors, 0 warnings. (took 16s.294ms) 
+ 
+Saving workspace. 
+Flashing project 
+Build is Done 
+Starting AI validation on target with custom dataset : C:\Users\batuh\OneDrive\Desktop\6 - Python\System Implementation\test\X_test_features.csv... 
+C:/Users/batuh/STM32Cube/Repository//Packs/STMicroelectronics/X-CUBE-AI/10.2.1/Utilities/windows/stedgeai.exe validate --target stm32h7 --name network -m C:/Users/batuh/OneDrive/Desktop/6 - Python/System Implementation/models/gb_model.onnx --compression none --verbosity 1 --workspace C:/Users/batuh/AppData/Local/Temp/mxAI_workspace7133046589633008935914139874312006 --output C:/Users/batuh/.stm32cubemx/network_output --valoutput C:/Users/batuh/OneDrive/Desktop/6 - Python/System Implementation/test/y_test_labels.csv --mode target --valinput C:/Users/batuh/OneDrive/Desktop/6 - Python/System Implementation/test/X_test_features.csv --desc serial:115200 
+ST Edge AI Core v2.2.0-20266 2adc00962 
+Setting validation data... 
+ loading file: C:\Users\batuh\OneDrive\Desktop\6 - Python\System Implementation\test\X_test_features.csv 
+   samples are reshaped: (1967, 3) -> (1967, 1, 1, 3) 
+ loading file: C:\Users\batuh\OneDrive\Desktop\6 - Python\System Implementation\test\y_test_labels.csv 
+   samples are reshaped: (1967, 1) -> (1967, 1, 1, 1) 
+   I[1]: (1967, 1, 1, 3)/float32, min/max=[-1.114713, 31.300995], mean/std=[3.325300, 4.235586] 
+   O[1]: (1967, 1, 1, 1)/float32, min/max=[0.000000, 3.000000], mean/std=[1.718353, 1.029303] 
+Creating c (debug) info json file C:\Users\batuh\.stm32cubemx\network_output\network_c_info.json 
+  
+ Exec/report summary (validate) 
+ ------------------------------------------------------------------------------------------------------------------- 
+ model file         :   C:\Users\batuh\OneDrive\Desktop\6 - Python\System Implementation\models\gb_model.onnx        
+ type               :   onnx                                                                                         
+ c_name             :   network                                                                                      
+ compression        :   none                                                                                         
+ options            :   allocate-inputs, allocate-outputs                                                            
+ optimization       :   balanced                                                                                     
+ target/series      :   stm32h7                                                                                      
+ workspace dir      :   C:\Users\batuh\AppData\Local\Temp\mxAI_workspace7133046589633008935914139874312006           
+ output dir         :   C:\Users\batuh\.stm32cubemx\network_output                                                   
+ vinput files       :   C:\Users\batuh\OneDrive\Desktop\6 - Python\System Implementation\test\X_test_features.csv    
+ voutput files      :   C:\Users\batuh\OneDrive\Desktop\6 - Python\System Implementation\test\y_test_labels.csv      
+ model_fmt          :   undefined                                                                                    
+ model_name         :   gb_model                                                                                     
+ model_hash         :   0x185c41803314f03066be83bf081d9f03                                                           
+ params #           :   17,133 items (39.24 KiB)                                                                     
+ ------------------------------------------------------------------------------------------------------------------- 
+ input 1/1          :   'X', f32(1x1x3), 12 Bytes, activations                                                       
+ output 1/1         :   'label0', int32(1x1), 4 Bytes, activations                                                   
+ macc               :   1,600                                                                                        
+ weights (ro)       :   40,188 B (39.25 KiB) (1 segment) / -28,344(-41.4%) vs float model                            
+ activations (rw)   :   32 B (32 B) (1 segment) *                                                                    
+ ram (total)        :   32 B (32 B) = 32 + 0 + 0                                                                     
+ ------------------------------------------------------------------------------------------------------------------- 
+ (*) 'input'/'output' buffers are allocated in the activations buffer 
+Running the ONNX model... 
+Running the ST.AI c-model (AI RUNNER)...(name=network, mode=TARGET) 
+ Proto-buffer driver v2.0 (msg v3.1) (Serial driver v1.0 - COM8:115200) ['network'] 
+  Summary 'network' - ['network'] 
+  -------------------------------------------------------------------------------------------------------- 
+  I[1/1] 'input_1'    :   f32[1,1,1,3], 12 Bytes, activations 
+  O[1/1] 'output_1'   :   int32[1,1,1,1], 4 Bytes, activations 
+  n_nodes             :   1 
+  activations         :   32 
+  weights             :   40188 
+  macc                :   1600 
+  hash                :   0x185c41803314f03066be83bf081d9f03 
+  compile_datetime    :   Jul 24 2026 15:47:22 
+  -------------------------------------------------------------------------------------------------------- 
+  protocol            :   Proto-buffer driver v2.0 (msg v3.1) (Serial driver v1.0 - COM8:115200) 
+  tools               :   ST.AI (legacy api) v2.2.0 
+  runtime lib         :   v10.1.0-ae536891 compiled with GCC 12.3.1 (GCC) 
+  capabilities        :   IO_ONLY, PER_LAYER, PER_LAYER_WITH_DATA 
+  device.desc         :   stm32 family - 0x450 - STM32H743/53/50xx and STM32H745/55/47/57xx @480/240MHz 
+  device.attrs        :   fpu,art_lat=4,core_icache,core_dcache 
+  -------------------------------------------------------------------------------------------------------- 
+STAI.IO:   0%|          | 0/1967 [00:00<?, ?it/s] 
+STAI.IO:   1%|1         | 24/1967 [00:00<00:11, 163.52it/s] 
+STAI.IO:   2%|2         | 41/1967 [00:00<00:53, 36.08it/s]  
+STAI.IO:   2%|2         | 49/1967 [00:01<01:03, 30.17it/s] 
+STAI.IO:   3%|2         | 55/1967 [00:01<01:10, 27.18it/s] 
+STAI.IO:   3%|2         | 59/1967 [00:01<01:14, 25.66it/s] 
+STAI.IO:   3%|3         | 63/1967 [00:02<01:17, 24.42it/s] 
+STAI.IO:   3%|3         | 66/1967 [00:02<01:20, 23.60it/s] 
+STAI.IO:   4%|3         | 69/1967 [00:02<01:22, 22.87it/s] 
+STAI.IO:   4%|3         | 72/1967 [00:02<01:25, 22.24it/s] 
+STAI.IO:   4%|3         | 75/1967 [00:02<01:27, 21.71it/s] 
+STAI.IO:   4%|3         | 78/1967 [00:02<01:28, 21.34it/s] 
+STAI.IO:   4%|4         | 81/1967 [00:02<01:29, 21.04it/s] 
+STAI.IO:   4%|4         | 84/1967 [00:03<01:30, 20.78it/s] 
+STAI.IO:   4%|4         | 87/1967 [00:03<01:31, 20.63it/s] 
+STAI.IO:   5%|4         | 90/1967 [00:03<01:31, 20.53it/s] 
+STAI.IO:   5%|4         | 93/1967 [00:03<01:31, 20.48it/s] 
+STAI.IO:   5%|4         | 96/1967 [00:03<01:31, 20.44it/s] 
+STAI.IO:   5%|5         | 99/1967 [00:03<01:31, 20.38it/s] 
+STAI.IO:   5%|5         | 102/1967 [00:03<01:31, 20.38it/s] 
+STAI.IO:   5%|5         | 105/1967 [00:04<01:31, 20.35it/s] 
+STAI.IO:   5%|5         | 108/1967 [00:04<01:31, 20.32it/s] 
+STAI.IO:   6%|5         | 111/1967 [00:04<01:31, 20.32it/s] 
+STAI.IO:   6%|5         | 114/1967 [00:04<01:31, 20.15it/s] 
+STAI.IO:   6%|5         | 117/1967 [00:04<01:31, 20.17it/s] 
+STAI.IO:   6%|6         | 120/1967 [00:04<01:31, 20.20it/s] 
+STAI.IO:   6%|6         | 123/1967 [00:05<01:31, 20.25it/s] 
+STAI.IO:   6%|6         | 126/1967 [00:05<01:30, 20.24it/s] 
+STAI.IO:   7%|6         | 129/1967 [00:05<01:30, 20.31it/s] 
+STAI.IO:   7%|6         | 132/1967 [00:05<01:30, 20.29it/s] 
+STAI.IO:   7%|6         | 135/1967 [00:05<01:30, 20.28it/s] 
+STAI.IO:   7%|7         | 138/1967 [00:05<01:30, 20.27it/s] 
+STAI.IO:   7%|7         | 141/1967 [00:05<01:30, 20.27it/s] 
+STAI.IO:   7%|7         | 144/1967 [00:06<01:29, 20.27it/s] 
+STAI.IO:   7%|7         | 147/1967 [00:06<01:30, 20.19it/s] 
+STAI.IO:   8%|7         | 150/1967 [00:06<01:30, 20.18it/s] 
+STAI.IO:   8%|7         | 153/1967 [00:06<01:29, 20.17it/s] 
+STAI.IO:   8%|7         | 156/1967 [00:06<01:29, 20.23it/s] 
+STAI.IO:   8%|8         | 159/1967 [00:06<01:29, 20.22it/s] 
+STAI.IO:   8%|8         | 162/1967 [00:06<01:29, 20.26it/s] 
+STAI.IO:   8%|8         | 165/1967 [00:07<01:29, 20.23it/s] 
+STAI.IO:   9%|8         | 168/1967 [00:07<01:28, 20.24it/s] 
+STAI.IO:   9%|8         | 171/1967 [00:07<01:28, 20.21it/s] 
+STAI.IO:   9%|8         | 174/1967 [00:07<01:28, 20.22it/s] 
+STAI.IO:   9%|8         | 177/1967 [00:07<01:28, 20.21it/s] 
+STAI.IO:   9%|9         | 180/1967 [00:07<01:28, 20.23it/s] 
+STAI.IO:   9%|9         | 183/1967 [00:07<01:27, 20.30it/s] 
+STAI.IO:   9%|9         | 186/1967 [00:08<01:27, 20.27it/s] 
+STAI.IO:  10%|9         | 189/1967 [00:08<01:27, 20.30it/s] 
+STAI.IO:  10%|9         | 192/1967 [00:08<01:28, 20.00it/s] 
+STAI.IO:  10%|#         | 198/1967 [00:08<01:27, 20.15it/s] 
+STAI.IO:  10%|#         | 201/1967 [00:08<01:27, 20.18it/s] 
+STAI.IO:  10%|#         | 204/1967 [00:09<01:27, 20.23it/s] 
+STAI.IO:  11%|#         | 207/1967 [00:09<01:26, 20.26it/s] 
+STAI.IO:  11%|#         | 210/1967 [00:09<01:26, 20.27it/s] 
+STAI.IO:  11%|#         | 213/1967 [00:09<01:26, 20.28it/s] 
+STAI.IO:  11%|#         | 216/1967 [00:09<01:26, 20.23it/s] 
+STAI.IO:  11%|#1        | 219/1967 [00:09<01:26, 20.26it/s] 
+STAI.IO:  11%|#1        | 222/1967 [00:09<01:26, 20.22it/s] 
+STAI.IO:  11%|#1        | 225/1967 [00:10<01:26, 20.20it/s] 
+STAI.IO:  12%|#1        | 228/1967 [00:10<01:26, 20.15it/s] 
+STAI.IO:  12%|#1        | 231/1967 [00:10<01:26, 20.16it/s] 
+STAI.IO:  12%|#1        | 234/1967 [00:10<01:25, 20.17it/s] 
+STAI.IO:  12%|#2        | 237/1967 [00:10<01:25, 20.17it/s] 
+STAI.IO:  12%|#2        | 240/1967 [00:10<01:25, 20.20it/s] 
+STAI.IO:  12%|#2        | 243/1967 [00:10<01:25, 20.23it/s] 
+STAI.IO:  13%|#2        | 246/1967 [00:11<01:25, 20.24it/s] 
+STAI.IO:  13%|#2        | 249/1967 [00:11<01:24, 20.23it/s] 
+STAI.IO:  13%|#2        | 252/1967 [00:11<01:24, 20.21it/s] 
+STAI.IO:  13%|#2        | 255/1967 [00:11<01:24, 20.25it/s] 
+STAI.IO:  13%|#3        | 258/1967 [00:11<01:24, 20.26it/s] 
+STAI.IO:  13%|#3        | 261/1967 [00:11<01:24, 20.27it/s] 
+STAI.IO:  13%|#3        | 264/1967 [00:12<01:24, 20.26it/s] 
+STAI.IO:  14%|#3        | 267/1967 [00:12<01:23, 20.29it/s] 
+STAI.IO:  14%|#3        | 270/1967 [00:12<01:23, 20.30it/s] 
+STAI.IO:  14%|#3        | 273/1967 [00:12<01:23, 20.26it/s] 
+STAI.IO:  14%|#4        | 276/1967 [00:12<01:23, 20.30it/s] 
+STAI.IO:  14%|#4        | 279/1967 [00:12<01:23, 20.28it/s] 
+STAI.IO:  14%|#4        | 282/1967 [00:12<01:22, 20.30it/s] 
+STAI.IO:  14%|#4        | 285/1967 [00:13<01:23, 20.23it/s] 
+STAI.IO:  15%|#4        | 288/1967 [00:13<01:23, 20.21it/s] 
+STAI.IO:  15%|#4        | 291/1967 [00:13<01:22, 20.22it/s] 
+STAI.IO:  15%|#4        | 294/1967 [00:13<01:22, 20.23it/s] 
+STAI.IO:  15%|#5        | 297/1967 [00:13<01:22, 20.27it/s] 
+STAI.IO:  15%|#5        | 300/1967 [00:13<01:22, 20.30it/s] 
+STAI.IO:  15%|#5        | 303/1967 [00:13<01:21, 20.30it/s] 
+STAI.IO:  16%|#5        | 306/1967 [00:14<01:21, 20.30it/s] 
+STAI.IO:  16%|#5        | 309/1967 [00:14<01:21, 20.23it/s] 
+STAI.IO:  16%|#5        | 312/1967 [00:14<01:21, 20.22it/s] 
+STAI.IO:  16%|#6        | 315/1967 [00:14<01:21, 20.21it/s] 
+STAI.IO:  16%|#6        | 318/1967 [00:14<01:21, 20.26it/s] 
+STAI.IO:  16%|#6        | 321/1967 [00:14<01:21, 20.27it/s] 
+STAI.IO:  16%|#6        | 324/1967 [00:14<01:21, 20.25it/s] 
+STAI.IO:  17%|#6        | 327/1967 [00:15<01:21, 20.21it/s] 
+STAI.IO:  17%|#6        | 330/1967 [00:15<01:21, 20.21it/s] 
+STAI.IO:  17%|#6        | 333/1967 [00:15<01:20, 20.25it/s] 
+STAI.IO:  17%|#7        | 336/1967 [00:15<01:20, 20.23it/s] 
+STAI.IO:  17%|#7        | 339/1967 [00:15<01:20, 20.24it/s] 
+STAI.IO:  17%|#7        | 342/1967 [00:15<01:20, 20.28it/s] 
+STAI.IO:  18%|#7        | 345/1967 [00:16<01:20, 20.27it/s] 
+STAI.IO:  18%|#7        | 348/1967 [00:16<01:20, 20.18it/s] 
+STAI.IO:  18%|#7        | 351/1967 [00:16<01:20, 20.15it/s] 
+STAI.IO:  18%|#7        | 354/1967 [00:16<01:19, 20.19it/s] 
+STAI.IO:  18%|#8        | 357/1967 [00:16<01:19, 20.21it/s] 
+STAI.IO:  18%|#8        | 360/1967 [00:16<01:19, 20.24it/s] 
+STAI.IO:  18%|#8        | 363/1967 [00:16<01:19, 20.25it/s] 
+STAI.IO:  19%|#8        | 366/1967 [00:17<01:19, 20.24it/s] 
+STAI.IO:  19%|#8        | 369/1967 [00:17<01:19, 20.22it/s] 
+STAI.IO:  19%|#8        | 372/1967 [00:17<01:18, 20.24it/s] 
+STAI.IO:  19%|#9        | 375/1967 [00:17<01:18, 20.24it/s] 
+STAI.IO:  19%|#9        | 378/1967 [00:17<01:18, 20.28it/s] 
+STAI.IO:  19%|#9        | 381/1967 [00:17<01:18, 20.26it/s] 
+STAI.IO:  20%|#9        | 384/1967 [00:17<01:18, 20.28it/s] 
+STAI.IO:  20%|#9        | 387/1967 [00:18<01:17, 20.26it/s] 
+STAI.IO:  20%|#9        | 390/1967 [00:18<01:17, 20.29it/s] 
+STAI.IO:  20%|#9        | 393/1967 [00:18<01:17, 20.28it/s] 
+STAI.IO:  20%|##        | 396/1967 [00:18<01:17, 20.19it/s] 
+STAI.IO:  20%|##        | 399/1967 [00:18<01:17, 20.19it/s] 
+STAI.IO:  20%|##        | 402/1967 [00:18<01:17, 20.20it/s] 
+STAI.IO:  21%|##        | 405/1967 [00:18<01:17, 20.24it/s] 
+STAI.IO:  21%|##        | 408/1967 [00:19<01:17, 20.22it/s] 
+STAI.IO:  21%|##        | 411/1967 [00:19<01:16, 20.23it/s] 
+STAI.IO:  21%|##1       | 414/1967 [00:19<01:16, 20.24it/s] 
+STAI.IO:  21%|##1       | 417/1967 [00:19<01:16, 20.28it/s] 
+STAI.IO:  21%|##1       | 420/1967 [00:19<01:16, 20.25it/s] 
+STAI.IO:  22%|##1       | 423/1967 [00:19<01:16, 20.27it/s] 
+STAI.IO:  22%|##1       | 426/1967 [00:20<01:16, 20.17it/s] 
+STAI.IO:  22%|##1       | 429/1967 [00:20<01:16, 20.23it/s] 
+STAI.IO:  22%|##1       | 432/1967 [00:20<01:15, 20.22it/s] 
+STAI.IO:  22%|##2       | 435/1967 [00:20<01:15, 20.26it/s] 
+STAI.IO:  22%|##2       | 438/1967 [00:20<01:15, 20.25it/s] 
+STAI.IO:  22%|##2       | 441/1967 [00:20<01:15, 20.26it/s] 
+STAI.IO:  23%|##2       | 444/1967 [00:20<01:15, 20.27it/s] 
+STAI.IO:  23%|##2       | 447/1967 [00:21<01:15, 20.19it/s] 
+STAI.IO:  23%|##2       | 450/1967 [00:21<01:15, 20.21it/s] 
+STAI.IO:  23%|##3       | 453/1967 [00:21<01:14, 20.19it/s] 
+STAI.IO:  23%|##3       | 456/1967 [00:21<01:14, 20.18it/s] 
+STAI.IO:  23%|##3       | 459/1967 [00:21<01:14, 20.21it/s] 
+STAI.IO:  23%|##3       | 462/1967 [00:21<01:14, 20.22it/s] 
+STAI.IO:  24%|##3       | 465/1967 [00:21<01:14, 20.24it/s] 
+STAI.IO:  24%|##3       | 468/1967 [00:22<01:13, 20.27it/s] 
+STAI.IO:  24%|##3       | 471/1967 [00:22<01:13, 20.24it/s] 
+STAI.IO:  24%|##4       | 474/1967 [00:22<01:13, 20.29it/s] 
+STAI.IO:  24%|##4       | 477/1967 [00:22<01:13, 20.26it/s] 
+STAI.IO:  24%|##4       | 480/1967 [00:22<01:13, 20.29it/s] 
+STAI.IO:  25%|##4       | 483/1967 [00:22<01:13, 20.27it/s] 
+STAI.IO:  25%|##4       | 486/1967 [00:22<01:12, 20.30it/s] 
+STAI.IO:  25%|##4       | 489/1967 [00:23<01:12, 20.28it/s] 
+STAI.IO:  25%|##5       | 492/1967 [00:23<01:12, 20.28it/s] 
+STAI.IO:  25%|##5       | 495/1967 [00:23<01:12, 20.28it/s] 
+STAI.IO:  25%|##5       | 498/1967 [00:23<01:12, 20.26it/s] 
+STAI.IO:  25%|##5       | 501/1967 [00:23<01:12, 20.19it/s] 
+STAI.IO:  26%|##5       | 504/1967 [00:23<01:12, 20.24it/s] 
+STAI.IO:  26%|##5       | 507/1967 [00:24<01:12, 20.26it/s] 
+STAI.IO:  26%|##5       | 510/1967 [00:24<01:11, 20.26it/s] 
+STAI.IO:  26%|##6       | 513/1967 [00:24<01:11, 20.27it/s] 
+STAI.IO:  26%|##6       | 516/1967 [00:24<01:11, 20.26it/s] 
+STAI.IO:  26%|##6       | 519/1967 [00:24<01:11, 20.27it/s] 
+STAI.IO:  27%|##6       | 522/1967 [00:24<01:11, 20.26it/s] 
+STAI.IO:  27%|##6       | 525/1967 [00:24<01:11, 20.24it/s] 
+STAI.IO:  27%|##6       | 528/1967 [00:25<01:11, 20.22it/s] 
+STAI.IO:  27%|##6       | 531/1967 [00:25<01:10, 20.24it/s] 
+STAI.IO:  27%|##7       | 534/1967 [00:25<01:10, 20.27it/s] 
+STAI.IO:  27%|##7       | 537/1967 [00:25<01:10, 20.25it/s] 
+STAI.IO:  27%|##7       | 540/1967 [00:25<01:10, 20.25it/s] 
+STAI.IO:  28%|##7       | 543/1967 [00:25<01:10, 20.25it/s] 
+STAI.IO:  28%|##7       | 546/1967 [00:25<01:10, 20.26it/s] 
+STAI.IO:  28%|##7       | 549/1967 [00:26<01:09, 20.27it/s] 
+STAI.IO:  28%|##8       | 552/1967 [00:26<01:09, 20.33it/s] 
+STAI.IO:  28%|##8       | 555/1967 [00:26<01:09, 20.23it/s] 
+STAI.IO:  28%|##8       | 558/1967 [00:26<01:09, 20.17it/s] 
+STAI.IO:  29%|##8       | 561/1967 [00:26<01:09, 20.17it/s] 
+STAI.IO:  29%|##8       | 564/1967 [00:26<01:09, 20.21it/s] 
+STAI.IO:  29%|##8       | 567/1967 [00:26<01:09, 20.20it/s] 
+STAI.IO:  29%|##8       | 570/1967 [00:27<01:09, 20.22it/s] 
+STAI.IO:  29%|##9       | 573/1967 [00:27<01:08, 20.26it/s] 
+STAI.IO:  29%|##9       | 576/1967 [00:27<01:08, 20.29it/s] 
+STAI.IO:  29%|##9       | 579/1967 [00:27<01:08, 20.28it/s] 
+STAI.IO:  30%|##9       | 582/1967 [00:27<01:08, 20.26it/s] 
+STAI.IO:  30%|##9       | 585/1967 [00:27<01:08, 20.28it/s] 
+STAI.IO:  30%|##9       | 588/1967 [00:28<01:07, 20.28it/s] 
+STAI.IO:  30%|###       | 591/1967 [00:28<01:07, 20.29it/s] 
+STAI.IO:  30%|###       | 594/1967 [00:28<01:07, 20.28it/s] 
+STAI.IO:  30%|###       | 597/1967 [00:28<01:07, 20.28it/s] 
+STAI.IO:  31%|###       | 600/1967 [00:28<01:07, 20.29it/s] 
+STAI.IO:  31%|###       | 603/1967 [00:28<01:07, 20.25it/s] 
+STAI.IO:  31%|###       | 606/1967 [00:28<01:07, 20.27it/s] 
+STAI.IO:  31%|###       | 609/1967 [00:29<01:07, 20.22it/s] 
+STAI.IO:  31%|###1      | 612/1967 [00:29<01:06, 20.24it/s] 
+STAI.IO:  31%|###1      | 615/1967 [00:29<01:06, 20.27it/s] 
+STAI.IO:  31%|###1      | 618/1967 [00:29<01:06, 20.26it/s] 
+STAI.IO:  32%|###1      | 621/1967 [00:29<01:06, 20.26it/s] 
+STAI.IO:  32%|###1      | 624/1967 [00:29<01:06, 20.26it/s] 
+STAI.IO:  32%|###1      | 627/1967 [00:29<01:06, 20.29it/s] 
+STAI.IO:  32%|###2      | 630/1967 [00:30<01:05, 20.28it/s] 
+STAI.IO:  32%|###2      | 633/1967 [00:30<01:05, 20.34it/s] 
+STAI.IO:  32%|###2      | 636/1967 [00:30<01:05, 20.29it/s] 
+STAI.IO:  32%|###2      | 639/1967 [00:30<01:05, 20.30it/s] 
+STAI.IO:  33%|###2      | 642/1967 [00:30<01:05, 20.32it/s] 
+STAI.IO:  33%|###2      | 645/1967 [00:30<01:05, 20.34it/s] 
+STAI.IO:  33%|###2      | 648/1967 [00:30<01:04, 20.36it/s] 
+STAI.IO:  33%|###3      | 651/1967 [00:31<01:04, 20.28it/s] 
+STAI.IO:  33%|###3      | 654/1967 [00:31<01:04, 20.27it/s] 
+STAI.IO:  33%|###3      | 657/1967 [00:31<01:04, 20.29it/s] 
+STAI.IO:  34%|###3      | 660/1967 [00:31<01:04, 20.30it/s] 
+STAI.IO:  34%|###3      | 663/1967 [00:31<01:04, 20.30it/s] 
+STAI.IO:  34%|###3      | 666/1967 [00:31<01:04, 20.31it/s] 
+STAI.IO:  34%|###4      | 669/1967 [00:32<01:03, 20.32it/s] 
+STAI.IO:  34%|###4      | 672/1967 [00:32<01:03, 20.28it/s] 
+STAI.IO:  34%|###4      | 675/1967 [00:32<01:03, 20.29it/s] 
+STAI.IO:  34%|###4      | 678/1967 [00:32<01:03, 20.30it/s] 
+STAI.IO:  35%|###4      | 681/1967 [00:32<01:03, 20.25it/s] 
+STAI.IO:  35%|###4      | 684/1967 [00:32<01:03, 20.26it/s] 
+STAI.IO:  35%|###4      | 687/1967 [00:32<01:03, 20.30it/s] 
+STAI.IO:  35%|###5      | 690/1967 [00:33<01:02, 20.28it/s] 
+STAI.IO:  35%|###5      | 693/1967 [00:33<01:02, 20.28it/s] 
+STAI.IO:  35%|###5      | 696/1967 [00:33<01:02, 20.29it/s] 
+STAI.IO:  36%|###5      | 699/1967 [00:33<01:02, 20.26it/s] 
+STAI.IO:  36%|###5      | 702/1967 [00:33<01:02, 20.32it/s] 
+STAI.IO:  36%|###5      | 705/1967 [00:33<01:02, 20.27it/s] 
+STAI.IO:  36%|###5      | 708/1967 [00:33<01:02, 20.24it/s] 
+STAI.IO:  36%|###6      | 711/1967 [00:34<01:01, 20.26it/s] 
+STAI.IO:  36%|###6      | 714/1967 [00:34<01:01, 20.26it/s] 
+STAI.IO:  36%|###6      | 717/1967 [00:34<01:01, 20.26it/s] 
+STAI.IO:  37%|###6      | 720/1967 [00:34<01:01, 20.29it/s] 
+STAI.IO:  37%|###6      | 723/1967 [00:34<01:01, 20.26it/s] 
+STAI.IO:  37%|###6      | 726/1967 [00:34<01:01, 20.28it/s] 
+STAI.IO:  37%|###7      | 729/1967 [00:34<01:00, 20.31it/s] 
+STAI.IO:  37%|###7      | 732/1967 [00:35<01:00, 20.27it/s] 
+STAI.IO:  37%|###7      | 735/1967 [00:35<01:00, 20.26it/s] 
+STAI.IO:  38%|###7      | 738/1967 [00:35<01:00, 20.30it/s] 
+STAI.IO:  38%|###7      | 741/1967 [00:35<01:00, 20.28it/s] 
+STAI.IO:  38%|###7      | 744/1967 [00:35<01:00, 20.28it/s] 
+STAI.IO:  38%|###7      | 747/1967 [00:35<01:00, 20.28it/s] 
+STAI.IO:  38%|###8      | 750/1967 [00:35<01:00, 20.25it/s] 
+STAI.IO:  38%|###8      | 753/1967 [00:36<01:00, 20.18it/s] 
+STAI.IO:  38%|###8      | 756/1967 [00:36<01:00, 20.17it/s] 
+STAI.IO:  39%|###8      | 759/1967 [00:36<01:00, 20.10it/s] 
+STAI.IO:  39%|###8      | 762/1967 [00:36<00:59, 20.15it/s] 
+STAI.IO:  39%|###8      | 765/1967 [00:36<00:59, 20.15it/s] 
+STAI.IO:  39%|###9      | 768/1967 [00:36<00:59, 20.15it/s] 
+STAI.IO:  39%|###9      | 771/1967 [00:37<00:59, 20.17it/s] 
+STAI.IO:  39%|###9      | 774/1967 [00:37<00:59, 20.21it/s] 
+STAI.IO:  40%|###9      | 777/1967 [00:37<00:58, 20.19it/s] 
+STAI.IO:  40%|###9      | 780/1967 [00:37<00:58, 20.19it/s] 
+STAI.IO:  40%|###9      | 783/1967 [00:37<00:58, 20.18it/s] 
+STAI.IO:  40%|###9      | 786/1967 [00:37<00:58, 20.16it/s] 
+STAI.IO:  40%|####      | 789/1967 [00:37<00:58, 20.15it/s] 
+STAI.IO:  40%|####      | 792/1967 [00:38<00:58, 20.18it/s] 
+STAI.IO:  40%|####      | 795/1967 [00:38<00:57, 20.25it/s] 
+STAI.IO:  41%|####      | 798/1967 [00:38<00:57, 20.22it/s] 
+STAI.IO:  41%|####      | 801/1967 [00:38<00:57, 20.27it/s] 
+STAI.IO:  41%|####      | 804/1967 [00:38<00:57, 20.28it/s] 
+STAI.IO:  41%|####1     | 807/1967 [00:38<00:57, 20.30it/s] 
+STAI.IO:  41%|####1     | 810/1967 [00:38<00:57, 20.28it/s] 
+STAI.IO:  41%|####1     | 813/1967 [00:39<00:56, 20.28it/s] 
+STAI.IO:  41%|####1     | 816/1967 [00:39<00:56, 20.27it/s] 
+STAI.IO:  42%|####1     | 819/1967 [00:39<00:56, 20.30it/s] 
+STAI.IO:  42%|####1     | 822/1967 [00:39<00:56, 20.28it/s] 
+STAI.IO:  42%|####1     | 825/1967 [00:39<00:56, 20.28it/s] 
+STAI.IO:  42%|####2     | 828/1967 [00:39<00:56, 20.26it/s] 
+STAI.IO:  42%|####2     | 831/1967 [00:40<00:56, 20.26it/s] 
+STAI.IO:  42%|####2     | 834/1967 [00:40<00:55, 20.29it/s] 
+STAI.IO:  43%|####2     | 837/1967 [00:40<00:55, 20.29it/s] 
+STAI.IO:  43%|####2     | 840/1967 [00:40<00:55, 20.33it/s] 
+STAI.IO:  43%|####2     | 843/1967 [00:40<00:55, 20.30it/s] 
+STAI.IO:  43%|####3     | 846/1967 [00:40<00:55, 20.27it/s] 
+STAI.IO:  43%|####3     | 849/1967 [00:40<00:55, 20.30it/s] 
+STAI.IO:  43%|####3     | 852/1967 [00:41<00:54, 20.28it/s] 
+STAI.IO:  43%|####3     | 855/1967 [00:41<00:54, 20.25it/s] 
+STAI.IO:  44%|####3     | 858/1967 [00:41<00:54, 20.23it/s] 
+STAI.IO:  44%|####3     | 861/1967 [00:41<00:54, 20.25it/s] 
+STAI.IO:  44%|####3     | 864/1967 [00:41<00:54, 20.23it/s] 
+STAI.IO:  44%|####4     | 867/1967 [00:41<00:54, 20.22it/s] 
+STAI.IO:  44%|####4     | 870/1967 [00:41<00:54, 20.24it/s] 
+STAI.IO:  44%|####4     | 873/1967 [00:42<00:53, 20.28it/s] 
+STAI.IO:  45%|####4     | 876/1967 [00:42<00:53, 20.23it/s] 
+STAI.IO:  45%|####4     | 879/1967 [00:42<00:53, 20.26it/s] 
+STAI.IO:  45%|####4     | 882/1967 [00:42<00:53, 20.26it/s] 
+STAI.IO:  45%|####4     | 885/1967 [00:42<00:53, 20.27it/s] 
+STAI.IO:  45%|####5     | 888/1967 [00:42<00:53, 20.26it/s] 
+STAI.IO:  45%|####5     | 891/1967 [00:42<00:52, 20.31it/s] 
+STAI.IO:  45%|####5     | 894/1967 [00:43<00:52, 20.28it/s] 
+STAI.IO:  46%|####5     | 897/1967 [00:43<00:52, 20.29it/s] 
+STAI.IO:  46%|####5     | 900/1967 [00:43<00:52, 20.29it/s] 
+STAI.IO:  46%|####5     | 903/1967 [00:43<00:52, 20.22it/s] 
+STAI.IO:  46%|####6     | 906/1967 [00:43<00:52, 20.25it/s] 
+STAI.IO:  46%|####6     | 909/1967 [00:43<00:52, 20.26it/s] 
+STAI.IO:  46%|####6     | 912/1967 [00:44<00:51, 20.30it/s] 
+STAI.IO:  47%|####6     | 915/1967 [00:44<00:51, 20.28it/s] 
+STAI.IO:  47%|####6     | 918/1967 [00:44<00:51, 20.25it/s] 
+STAI.IO:  47%|####6     | 921/1967 [00:44<00:51, 20.29it/s] 
+STAI.IO:  47%|####6     | 924/1967 [00:44<00:51, 20.27it/s] 
+STAI.IO:  47%|####7     | 927/1967 [00:44<00:51, 20.29it/s] 
+STAI.IO:  47%|####7     | 930/1967 [00:44<00:51, 20.26it/s] 
+STAI.IO:  47%|####7     | 933/1967 [00:45<00:50, 20.29it/s] 
+STAI.IO:  48%|####7     | 936/1967 [00:45<00:50, 20.28it/s] 
+STAI.IO:  48%|####7     | 939/1967 [00:45<00:50, 20.31it/s] 
+STAI.IO:  48%|####7     | 942/1967 [00:45<00:50, 20.27it/s] 
+STAI.IO:  48%|####8     | 945/1967 [00:45<00:50, 20.28it/s] 
+STAI.IO:  48%|####8     | 948/1967 [00:45<00:50, 20.26it/s] 
+STAI.IO:  48%|####8     | 951/1967 [00:45<00:50, 20.27it/s] 
+STAI.IO:  49%|####8     | 954/1967 [00:46<00:49, 20.30it/s] 
+STAI.IO:  49%|####8     | 957/1967 [00:46<00:49, 20.26it/s] 
+STAI.IO:  49%|####8     | 960/1967 [00:46<00:49, 20.26it/s] 
+STAI.IO:  49%|####8     | 963/1967 [00:46<00:49, 20.26it/s] 
+STAI.IO:  49%|####9     | 966/1967 [00:46<00:49, 20.29it/s] 
+STAI.IO:  49%|####9     | 969/1967 [00:46<00:49, 20.25it/s] 
+STAI.IO:  49%|####9     | 972/1967 [00:46<00:49, 20.28it/s] 
+STAI.IO:  50%|####9     | 975/1967 [00:47<00:48, 20.28it/s] 
+STAI.IO:  50%|####9     | 978/1967 [00:47<00:48, 20.28it/s] 
+STAI.IO:  50%|####9     | 981/1967 [00:47<00:48, 20.27it/s] 
+STAI.IO:  50%|#####     | 984/1967 [00:47<00:48, 20.29it/s] 
+STAI.IO:  50%|#####     | 987/1967 [00:47<00:48, 20.30it/s] 
+STAI.IO:  50%|#####     | 990/1967 [00:47<00:48, 20.26it/s] 
+STAI.IO:  50%|#####     | 993/1967 [00:47<00:48, 20.28it/s] 
+STAI.IO:  51%|#####     | 996/1967 [00:48<00:47, 20.30it/s] 
+STAI.IO:  51%|#####     | 999/1967 [00:48<00:47, 20.26it/s] 
+STAI.IO:  51%|#####     | 1002/1967 [00:48<00:47, 20.28it/s] 
+STAI.IO:  51%|#####1    | 1005/1967 [00:48<00:47, 20.25it/s] 
+STAI.IO:  51%|#####1    | 1008/1967 [00:48<00:47, 20.27it/s] 
+STAI.IO:  51%|#####1    | 1011/1967 [00:48<00:47, 20.26it/s] 
+STAI.IO:  52%|#####1    | 1014/1967 [00:49<00:46, 20.30it/s] 
+STAI.IO:  52%|#####1    | 1017/1967 [00:49<00:46, 20.29it/s] 
+STAI.IO:  52%|#####1    | 1020/1967 [00:49<00:46, 20.29it/s] 
+STAI.IO:  52%|#####2    | 1023/1967 [00:49<00:46, 20.27it/s] 
+STAI.IO:  52%|#####2    | 1026/1967 [00:49<00:46, 20.26it/s] 
+STAI.IO:  52%|#####2    | 1029/1967 [00:49<00:46, 20.25it/s] 
+STAI.IO:  52%|#####2    | 1032/1967 [00:49<00:46, 20.26it/s] 
+STAI.IO:  53%|#####2    | 1035/1967 [00:50<00:45, 20.30it/s] 
+STAI.IO:  53%|#####2    | 1038/1967 [00:50<00:45, 20.30it/s] 
+STAI.IO:  53%|#####2    | 1041/1967 [00:50<00:45, 20.28it/s] 
+STAI.IO:  53%|#####3    | 1044/1967 [00:50<00:45, 20.31it/s] 
+STAI.IO:  53%|#####3    | 1047/1967 [00:50<00:45, 20.29it/s] 
+STAI.IO:  53%|#####3    | 1050/1967 [00:50<00:45, 20.22it/s] 
+STAI.IO:  54%|#####3    | 1053/1967 [00:50<00:45, 20.24it/s] 
+STAI.IO:  54%|#####3    | 1056/1967 [00:51<00:45, 20.19it/s] 
+STAI.IO:  54%|#####3    | 1059/1967 [00:51<00:45, 20.14it/s] 
+STAI.IO:  54%|#####3    | 1062/1967 [00:51<00:44, 20.20it/s] 
+STAI.IO:  54%|#####4    | 1065/1967 [00:51<00:44, 20.26it/s] 
+STAI.IO:  54%|#####4    | 1068/1967 [00:51<00:44, 20.25it/s] 
+STAI.IO:  54%|#####4    | 1071/1967 [00:51<00:44, 20.25it/s] 
+STAI.IO:  55%|#####4    | 1074/1967 [00:51<00:44, 20.27it/s] 
+STAI.IO:  55%|#####4    | 1077/1967 [00:52<00:43, 20.28it/s] 
+STAI.IO:  55%|#####4    | 1080/1967 [00:52<00:43, 20.30it/s] 
+STAI.IO:  55%|#####5    | 1083/1967 [00:52<00:43, 20.28it/s] 
+STAI.IO:  55%|#####5    | 1086/1967 [00:52<00:43, 20.33it/s] 
+STAI.IO:  55%|#####5    | 1089/1967 [00:52<00:43, 20.29it/s] 
+STAI.IO:  56%|#####5    | 1092/1967 [00:52<00:43, 20.26it/s] 
+STAI.IO:  56%|#####5    | 1095/1967 [00:53<00:43, 20.26it/s] 
+STAI.IO:  56%|#####5    | 1098/1967 [00:53<00:42, 20.27it/s] 
+STAI.IO:  56%|#####5    | 1101/1967 [00:53<00:42, 20.29it/s] 
+STAI.IO:  56%|#####6    | 1104/1967 [00:53<00:42, 20.28it/s] 
+STAI.IO:  56%|#####6    | 1107/1967 [00:53<00:42, 20.28it/s] 
+STAI.IO:  56%|#####6    | 1110/1967 [00:53<00:42, 20.26it/s] 
+STAI.IO:  57%|#####6    | 1113/1967 [00:53<00:42, 20.28it/s] 
+STAI.IO:  57%|#####6    | 1116/1967 [00:54<00:41, 20.29it/s] 
+STAI.IO:  57%|#####6    | 1119/1967 [00:54<00:41, 20.32it/s] 
+STAI.IO:  57%|#####7    | 1122/1967 [00:54<00:41, 20.29it/s] 
+STAI.IO:  57%|#####7    | 1125/1967 [00:54<00:41, 20.30it/s] 
+STAI.IO:  57%|#####7    | 1128/1967 [00:54<00:41, 20.29it/s] 
+STAI.IO:  57%|#####7    | 1131/1967 [00:54<00:41, 20.28it/s] 
+STAI.IO:  58%|#####7    | 1134/1967 [00:54<00:41, 20.26it/s] 
+STAI.IO:  58%|#####7    | 1137/1967 [00:55<00:40, 20.25it/s] 
+STAI.IO:  58%|#####7    | 1140/1967 [00:55<00:40, 20.27it/s] 
+STAI.IO:  58%|#####8    | 1143/1967 [00:55<00:40, 20.26it/s] 
+STAI.IO:  58%|#####8    | 1146/1967 [00:55<00:40, 20.24it/s] 
+STAI.IO:  58%|#####8    | 1149/1967 [00:55<00:40, 20.26it/s] 
+STAI.IO:  59%|#####8    | 1152/1967 [00:55<00:40, 20.24it/s] 
+STAI.IO:  59%|#####8    | 1155/1967 [00:55<00:40, 20.27it/s] 
+STAI.IO:  59%|#####8    | 1158/1967 [00:56<00:39, 20.27it/s] 
+STAI.IO:  59%|#####9    | 1161/1967 [00:56<00:39, 20.22it/s] 
+STAI.IO:  59%|#####9    | 1164/1967 [00:56<00:39, 20.25it/s] 
+STAI.IO:  59%|#####9    | 1167/1967 [00:56<00:39, 20.25it/s] 
+STAI.IO:  59%|#####9    | 1170/1967 [00:56<00:39, 20.23it/s] 
+STAI.IO:  60%|#####9    | 1173/1967 [00:56<00:39, 20.27it/s] 
+STAI.IO:  60%|#####9    | 1176/1967 [00:57<00:39, 20.26it/s] 
+STAI.IO:  60%|#####9    | 1179/1967 [00:57<00:38, 20.29it/s] 
+STAI.IO:  60%|######    | 1182/1967 [00:57<00:38, 20.29it/s] 
+STAI.IO:  60%|######    | 1185/1967 [00:57<00:38, 20.25it/s] 
+STAI.IO:  60%|######    | 1188/1967 [00:57<00:38, 20.25it/s] 
+STAI.IO:  61%|######    | 1191/1967 [00:57<00:38, 20.27it/s] 
+STAI.IO:  61%|######    | 1194/1967 [00:57<00:38, 20.28it/s] 
+STAI.IO:  61%|######    | 1197/1967 [00:58<00:37, 20.29it/s] 
+STAI.IO:  61%|######1   | 1200/1967 [00:58<00:37, 20.26it/s] 
+STAI.IO:  61%|######1   | 1203/1967 [00:58<00:37, 20.25it/s] 
+STAI.IO:  61%|######1   | 1206/1967 [00:58<00:37, 20.25it/s] 
+STAI.IO:  61%|######1   | 1209/1967 [00:58<00:37, 20.25it/s] 
+STAI.IO:  62%|######1   | 1212/1967 [00:58<00:37, 20.26it/s] 
+STAI.IO:  62%|######1   | 1215/1967 [00:58<00:37, 20.22it/s] 
+STAI.IO:  62%|######1   | 1218/1967 [00:59<00:37, 20.22it/s] 
+STAI.IO:  62%|######2   | 1221/1967 [00:59<00:36, 20.22it/s] 
+STAI.IO:  62%|######2   | 1224/1967 [00:59<00:36, 20.25it/s] 
+STAI.IO:  62%|######2   | 1227/1967 [00:59<00:36, 20.21it/s] 
+STAI.IO:  63%|######2   | 1230/1967 [00:59<00:36, 20.25it/s] 
+STAI.IO:  63%|######2   | 1233/1967 [00:59<00:36, 20.30it/s] 
+STAI.IO:  63%|######2   | 1236/1967 [00:59<00:36, 20.30it/s] 
+STAI.IO:  63%|######2   | 1239/1967 [01:00<00:35, 20.24it/s] 
+STAI.IO:  63%|######3   | 1242/1967 [01:00<00:35, 20.26it/s] 
+STAI.IO:  63%|######3   | 1245/1967 [01:00<00:35, 20.24it/s] 
+STAI.IO:  63%|######3   | 1248/1967 [01:00<00:35, 20.23it/s] 
+STAI.IO:  64%|######3   | 1251/1967 [01:00<00:35, 20.25it/s] 
+STAI.IO:  64%|######3   | 1254/1967 [01:00<00:35, 20.29it/s] 
+STAI.IO:  64%|######3   | 1257/1967 [01:01<00:34, 20.29it/s] 
+STAI.IO:  64%|######4   | 1260/1967 [01:01<00:34, 20.28it/s] 
+STAI.IO:  64%|######4   | 1263/1967 [01:01<00:34, 20.25it/s] 
+STAI.IO:  64%|######4   | 1266/1967 [01:01<00:34, 20.24it/s] 
+STAI.IO:  65%|######4   | 1269/1967 [01:01<00:34, 20.19it/s] 
+STAI.IO:  65%|######4   | 1272/1967 [01:01<00:34, 20.17it/s] 
+STAI.IO:  65%|######4   | 1275/1967 [01:01<00:34, 20.19it/s] 
+STAI.IO:  65%|######4   | 1278/1967 [01:02<00:34, 20.14it/s] 
+STAI.IO:  65%|######5   | 1281/1967 [01:02<00:34, 20.12it/s] 
+STAI.IO:  65%|######5   | 1284/1967 [01:02<00:33, 20.13it/s] 
+STAI.IO:  65%|######5   | 1287/1967 [01:02<00:33, 20.10it/s] 
+STAI.IO:  66%|######5   | 1290/1967 [01:02<00:33, 20.13it/s] 
+STAI.IO:  66%|######5   | 1293/1967 [01:02<00:33, 20.13it/s] 
+STAI.IO:  66%|######5   | 1296/1967 [01:02<00:33, 20.19it/s] 
+STAI.IO:  66%|######6   | 1299/1967 [01:03<00:33, 20.18it/s] 
+STAI.IO:  66%|######6   | 1302/1967 [01:03<00:32, 20.19it/s] 
+STAI.IO:  66%|######6   | 1305/1967 [01:03<00:32, 20.23it/s] 
+STAI.IO:  66%|######6   | 1308/1967 [01:03<00:32, 20.19it/s] 
+STAI.IO:  67%|######6   | 1311/1967 [01:03<00:32, 20.16it/s] 
+STAI.IO:  67%|######6   | 1314/1967 [01:03<00:32, 20.17it/s] 
+STAI.IO:  67%|######6   | 1317/1967 [01:03<00:32, 20.17it/s] 
+STAI.IO:  67%|######7   | 1320/1967 [01:04<00:32, 20.18it/s] 
+STAI.IO:  67%|######7   | 1323/1967 [01:04<00:31, 20.23it/s] 
+STAI.IO:  67%|######7   | 1326/1967 [01:04<00:31, 20.19it/s] 
+STAI.IO:  68%|######7   | 1329/1967 [01:04<00:31, 20.20it/s] 
+STAI.IO:  68%|######7   | 1332/1967 [01:04<00:31, 20.25it/s] 
+STAI.IO:  68%|######7   | 1335/1967 [01:04<00:31, 20.22it/s] 
+STAI.IO:  68%|######8   | 1338/1967 [01:05<00:31, 20.19it/s] 
+STAI.IO:  68%|######8   | 1341/1967 [01:05<00:31, 20.17it/s] 
+STAI.IO:  68%|######8   | 1344/1967 [01:05<00:30, 20.15it/s] 
+STAI.IO:  68%|######8   | 1347/1967 [01:05<00:30, 20.17it/s] 
+STAI.IO:  69%|######8   | 1350/1967 [01:05<00:30, 20.16it/s] 
+STAI.IO:  69%|######8   | 1353/1967 [01:05<00:30, 20.21it/s] 
+STAI.IO:  69%|######8   | 1356/1967 [01:05<00:30, 20.20it/s] 
+STAI.IO:  69%|######9   | 1359/1967 [01:06<00:30, 20.15it/s] 
+STAI.IO:  69%|######9   | 1362/1967 [01:06<00:30, 20.08it/s] 
+STAI.IO:  69%|######9   | 1365/1967 [01:06<00:29, 20.10it/s] 
+STAI.IO:  70%|######9   | 1368/1967 [01:06<00:29, 20.10it/s] 
+STAI.IO:  70%|######9   | 1371/1967 [01:06<00:29, 20.16it/s] 
+STAI.IO:  70%|######9   | 1374/1967 [01:06<00:29, 20.16it/s] 
+STAI.IO:  70%|#######   | 1377/1967 [01:06<00:29, 20.15it/s] 
+STAI.IO:  70%|#######   | 1380/1967 [01:07<00:29, 20.15it/s] 
+STAI.IO:  70%|#######   | 1383/1967 [01:07<00:28, 20.15it/s] 
+STAI.IO:  70%|#######   | 1386/1967 [01:07<00:28, 20.19it/s] 
+STAI.IO:  71%|#######   | 1389/1967 [01:07<00:28, 20.21it/s] 
+STAI.IO:  71%|#######   | 1392/1967 [01:07<00:28, 20.19it/s] 
+STAI.IO:  71%|#######   | 1395/1967 [01:07<00:28, 20.21it/s] 
+STAI.IO:  71%|#######1  | 1398/1967 [01:08<00:28, 20.23it/s] 
+STAI.IO:  71%|#######1  | 1401/1967 [01:08<00:28, 20.21it/s] 
+STAI.IO:  71%|#######1  | 1404/1967 [01:08<00:27, 20.27it/s] 
+STAI.IO:  72%|#######1  | 1407/1967 [01:08<00:27, 20.22it/s] 
+STAI.IO:  72%|#######1  | 1410/1967 [01:08<00:27, 20.25it/s] 
+STAI.IO:  72%|#######1  | 1413/1967 [01:08<00:27, 20.25it/s] 
+STAI.IO:  72%|#######1  | 1416/1967 [01:08<00:27, 20.23it/s] 
+STAI.IO:  72%|#######2  | 1419/1967 [01:09<00:27, 20.20it/s] 
+STAI.IO:  72%|#######2  | 1422/1967 [01:09<00:27, 20.17it/s] 
+STAI.IO:  72%|#######2  | 1425/1967 [01:09<00:26, 20.19it/s] 
+STAI.IO:  73%|#######2  | 1428/1967 [01:09<00:26, 20.21it/s] 
+STAI.IO:  73%|#######2  | 1431/1967 [01:09<00:26, 20.26it/s] 
+STAI.IO:  73%|#######2  | 1434/1967 [01:09<00:26, 20.23it/s] 
+STAI.IO:  73%|#######3  | 1437/1967 [01:09<00:26, 20.28it/s] 
+STAI.IO:  73%|#######3  | 1440/1967 [01:10<00:26, 20.22it/s] 
+STAI.IO:  73%|#######3  | 1443/1967 [01:10<00:25, 20.27it/s] 
+STAI.IO:  74%|#######3  | 1446/1967 [01:10<00:25, 20.22it/s] 
+STAI.IO:  74%|#######3  | 1449/1967 [01:10<00:25, 20.23it/s] 
+STAI.IO:  74%|#######3  | 1452/1967 [01:10<00:25, 20.25it/s] 
+STAI.IO:  74%|#######3  | 1455/1967 [01:10<00:25, 20.27it/s] 
+STAI.IO:  74%|#######4  | 1458/1967 [01:10<00:25, 20.32it/s] 
+STAI.IO:  74%|#######4  | 1461/1967 [01:11<00:24, 20.30it/s] 
+STAI.IO:  74%|#######4  | 1464/1967 [01:11<00:24, 20.20it/s] 
+STAI.IO:  75%|#######4  | 1467/1967 [01:11<00:24, 20.18it/s] 
+STAI.IO:  75%|#######4  | 1470/1967 [01:11<00:24, 20.18it/s] 
+STAI.IO:  75%|#######4  | 1473/1967 [01:11<00:24, 20.23it/s] 
+STAI.IO:  75%|#######5  | 1476/1967 [01:11<00:24, 20.23it/s] 
+STAI.IO:  75%|#######5  | 1479/1967 [01:12<00:24, 20.28it/s] 
+STAI.IO:  75%|#######5  | 1482/1967 [01:12<00:23, 20.24it/s] 
+STAI.IO:  75%|#######5  | 1485/1967 [01:12<00:23, 20.26it/s] 
+STAI.IO:  76%|#######5  | 1488/1967 [01:12<00:23, 20.24it/s] 
+STAI.IO:  76%|#######5  | 1491/1967 [01:12<00:23, 20.26it/s] 
+STAI.IO:  76%|#######5  | 1494/1967 [01:12<00:23, 20.26it/s] 
+STAI.IO:  76%|#######6  | 1497/1967 [01:12<00:23, 20.25it/s] 
+STAI.IO:  76%|#######6  | 1500/1967 [01:13<00:23, 20.24it/s] 
+STAI.IO:  76%|#######6  | 1503/1967 [01:13<00:22, 20.24it/s] 
+STAI.IO:  77%|#######6  | 1506/1967 [01:13<00:22, 20.22it/s] 
+STAI.IO:  77%|#######6  | 1509/1967 [01:13<00:22, 20.22it/s] 
+STAI.IO:  77%|#######6  | 1512/1967 [01:13<00:22, 20.19it/s] 
+STAI.IO:  77%|#######7  | 1515/1967 [01:13<00:22, 20.10it/s] 
+STAI.IO:  77%|#######7  | 1518/1967 [01:13<00:22, 20.17it/s] 
+STAI.IO:  77%|#######7  | 1521/1967 [01:14<00:22, 20.18it/s] 
+STAI.IO:  77%|#######7  | 1524/1967 [01:14<00:21, 20.21it/s] 
+STAI.IO:  78%|#######7  | 1527/1967 [01:14<00:21, 20.20it/s] 
+STAI.IO:  78%|#######7  | 1530/1967 [01:14<00:21, 20.23it/s] 
+STAI.IO:  78%|#######7  | 1533/1967 [01:14<00:21, 20.24it/s] 
+STAI.IO:  78%|#######8  | 1536/1967 [01:14<00:21, 20.24it/s] 
+STAI.IO:  78%|#######8  | 1539/1967 [01:14<00:21, 20.28it/s] 
+STAI.IO:  78%|#######8  | 1542/1967 [01:15<00:20, 20.27it/s] 
+STAI.IO:  79%|#######8  | 1545/1967 [01:15<00:20, 20.27it/s] 
+STAI.IO:  79%|#######8  | 1548/1967 [01:15<00:20, 20.22it/s] 
+STAI.IO:  79%|#######8  | 1551/1967 [01:15<00:20, 20.27it/s] 
+STAI.IO:  79%|#######9  | 1554/1967 [01:15<00:20, 20.28it/s] 
+STAI.IO:  79%|#######9  | 1557/1967 [01:15<00:20, 20.25it/s] 
+STAI.IO:  79%|#######9  | 1560/1967 [01:16<00:20, 20.27it/s] 
+STAI.IO:  79%|#######9  | 1563/1967 [01:16<00:19, 20.21it/s] 
+STAI.IO:  80%|#######9  | 1566/1967 [01:16<00:19, 20.22it/s] 
+STAI.IO:  80%|#######9  | 1569/1967 [01:16<00:19, 20.20it/s] 
+STAI.IO:  80%|#######9  | 1572/1967 [01:16<00:19, 20.23it/s] 
+STAI.IO:  80%|########  | 1575/1967 [01:16<00:19, 20.25it/s] 
+STAI.IO:  80%|########  | 1578/1967 [01:16<00:19, 20.25it/s] 
+STAI.IO:  80%|########  | 1581/1967 [01:17<00:19, 20.25it/s] 
+STAI.IO:  81%|########  | 1584/1967 [01:17<00:18, 20.24it/s] 
+STAI.IO:  81%|########  | 1587/1967 [01:17<00:18, 20.23it/s] 
+STAI.IO:  81%|########  | 1590/1967 [01:17<00:18, 20.28it/s] 
+STAI.IO:  81%|########  | 1593/1967 [01:17<00:18, 20.25it/s] 
+STAI.IO:  81%|########1 | 1596/1967 [01:17<00:18, 20.24it/s] 
+STAI.IO:  81%|########1 | 1599/1967 [01:17<00:18, 20.27it/s] 
+STAI.IO:  81%|########1 | 1602/1967 [01:18<00:17, 20.29it/s] 
+STAI.IO:  82%|########1 | 1605/1967 [01:18<00:17, 20.25it/s] 
+STAI.IO:  82%|########1 | 1608/1967 [01:18<00:17, 20.26it/s] 
+STAI.IO:  82%|########1 | 1611/1967 [01:18<00:17, 20.19it/s] 
+STAI.IO:  82%|########2 | 1614/1967 [01:18<00:17, 20.23it/s] 
+STAI.IO:  82%|########2 | 1617/1967 [01:18<00:17, 20.23it/s] 
+STAI.IO:  82%|########2 | 1620/1967 [01:18<00:17, 20.24it/s] 
+STAI.IO:  83%|########2 | 1623/1967 [01:19<00:17, 20.23it/s] 
+STAI.IO:  83%|########2 | 1626/1967 [01:19<00:16, 20.23it/s] 
+STAI.IO:  83%|########2 | 1629/1967 [01:19<00:16, 20.20it/s] 
+STAI.IO:  83%|########2 | 1632/1967 [01:19<00:16, 20.23it/s] 
+STAI.IO:  83%|########3 | 1635/1967 [01:19<00:16, 20.21it/s] 
+STAI.IO:  83%|########3 | 1638/1967 [01:19<00:16, 20.24it/s] 
+STAI.IO:  83%|########3 | 1641/1967 [01:20<00:16, 20.24it/s] 
+STAI.IO:  84%|########3 | 1644/1967 [01:20<00:15, 20.25it/s] 
+STAI.IO:  84%|########3 | 1647/1967 [01:20<00:15, 20.24it/s] 
+STAI.IO:  84%|########3 | 1650/1967 [01:20<00:15, 20.24it/s] 
+STAI.IO:  84%|########4 | 1653/1967 [01:20<00:15, 20.30it/s] 
+STAI.IO:  84%|########4 | 1656/1967 [01:20<00:15, 20.28it/s] 
+STAI.IO:  84%|########4 | 1659/1967 [01:20<00:15, 20.24it/s] 
+STAI.IO:  84%|########4 | 1662/1967 [01:21<00:15, 20.26it/s] 
+STAI.IO:  85%|########4 | 1665/1967 [01:21<00:14, 20.25it/s] 
+STAI.IO:  85%|########4 | 1668/1967 [01:21<00:14, 20.20it/s] 
+STAI.IO:  85%|########4 | 1671/1967 [01:21<00:14, 20.17it/s] 
+STAI.IO:  85%|########5 | 1674/1967 [01:21<00:14, 20.19it/s] 
+STAI.IO:  85%|########5 | 1677/1967 [01:21<00:14, 20.21it/s] 
+STAI.IO:  85%|########5 | 1680/1967 [01:21<00:14, 20.21it/s] 
+STAI.IO:  86%|########5 | 1683/1967 [01:22<00:14, 20.20it/s] 
+STAI.IO:  86%|########5 | 1686/1967 [01:22<00:13, 20.19it/s] 
+STAI.IO:  86%|########5 | 1689/1967 [01:22<00:13, 20.20it/s] 
+STAI.IO:  86%|########6 | 1692/1967 [01:22<00:13, 20.25it/s] 
+STAI.IO:  86%|########6 | 1695/1967 [01:22<00:13, 20.19it/s] 
+STAI.IO:  86%|########6 | 1698/1967 [01:22<00:13, 20.25it/s] 
+STAI.IO:  86%|########6 | 1701/1967 [01:22<00:13, 20.23it/s] 
+STAI.IO:  87%|########6 | 1704/1967 [01:23<00:12, 20.25it/s] 
+STAI.IO:  87%|########6 | 1707/1967 [01:23<00:12, 20.26it/s] 
+STAI.IO:  87%|########6 | 1710/1967 [01:23<00:12, 20.27it/s] 
+STAI.IO:  87%|########7 | 1713/1967 [01:23<00:12, 20.23it/s] 
+STAI.IO:  87%|########7 | 1716/1967 [01:23<00:12, 20.23it/s] 
+STAI.IO:  87%|########7 | 1719/1967 [01:23<00:12, 20.26it/s] 
+STAI.IO:  88%|########7 | 1722/1967 [01:24<00:12, 20.25it/s] 
+STAI.IO:  88%|########7 | 1725/1967 [01:24<00:11, 20.23it/s] 
+STAI.IO:  88%|########7 | 1728/1967 [01:24<00:11, 20.26it/s] 
+STAI.IO:  88%|########8 | 1731/1967 [01:24<00:11, 20.28it/s] 
+STAI.IO:  88%|########8 | 1734/1967 [01:24<00:11, 20.24it/s] 
+STAI.IO:  88%|########8 | 1737/1967 [01:24<00:11, 20.25it/s] 
+STAI.IO:  88%|########8 | 1740/1967 [01:24<00:11, 20.25it/s] 
+STAI.IO:  89%|########8 | 1743/1967 [01:25<00:11, 20.30it/s] 
+STAI.IO:  89%|########8 | 1746/1967 [01:25<00:10, 20.23it/s] 
+STAI.IO:  89%|########8 | 1749/1967 [01:25<00:10, 20.24it/s] 
+STAI.IO:  89%|########9 | 1752/1967 [01:25<00:10, 20.26it/s] 
+STAI.IO:  89%|########9 | 1755/1967 [01:25<00:10, 20.27it/s] 
+STAI.IO:  89%|########9 | 1758/1967 [01:25<00:10, 20.24it/s] 
+STAI.IO:  90%|########9 | 1761/1967 [01:25<00:10, 20.23it/s] 
+STAI.IO:  90%|########9 | 1764/1967 [01:26<00:10, 20.22it/s] 
+STAI.IO:  90%|########9 | 1767/1967 [01:26<00:09, 20.19it/s] 
+STAI.IO:  90%|########9 | 1770/1967 [01:26<00:09, 20.18it/s] 
+STAI.IO:  90%|######### | 1773/1967 [01:26<00:09, 20.20it/s] 
+STAI.IO:  90%|######### | 1776/1967 [01:26<00:09, 20.11it/s] 
+STAI.IO:  90%|######### | 1779/1967 [01:26<00:09, 20.20it/s] 
+STAI.IO:  91%|######### | 1782/1967 [01:26<00:09, 20.20it/s] 
+STAI.IO:  91%|######### | 1785/1967 [01:27<00:09, 20.21it/s] 
+STAI.IO:  91%|######### | 1788/1967 [01:27<00:08, 20.22it/s] 
+STAI.IO:  91%|#########1| 1791/1967 [01:27<00:08, 20.26it/s] 
+STAI.IO:  91%|#########1| 1794/1967 [01:27<00:08, 20.26it/s] 
+STAI.IO:  91%|#########1| 1797/1967 [01:27<00:08, 20.27it/s] 
+STAI.IO:  92%|#########1| 1800/1967 [01:27<00:08, 20.28it/s] 
+STAI.IO:  92%|#########1| 1803/1967 [01:28<00:08, 20.31it/s] 
+STAI.IO:  92%|#########1| 1806/1967 [01:28<00:07, 20.26it/s] 
+STAI.IO:  92%|#########1| 1809/1967 [01:28<00:07, 20.27it/s] 
+STAI.IO:  92%|#########2| 1812/1967 [01:28<00:07, 20.23it/s] 
+STAI.IO:  92%|#########2| 1815/1967 [01:28<00:07, 20.25it/s] 
+STAI.IO:  92%|#########2| 1818/1967 [01:28<00:07, 20.24it/s] 
+STAI.IO:  93%|#########2| 1821/1967 [01:28<00:07, 20.24it/s] 
+STAI.IO:  93%|#########2| 1824/1967 [01:29<00:07, 20.23it/s] 
+STAI.IO:  93%|#########2| 1827/1967 [01:29<00:06, 20.24it/s] 
+STAI.IO:  93%|#########3| 1830/1967 [01:29<00:06, 20.28it/s] 
+STAI.IO:  93%|#########3| 1833/1967 [01:29<00:06, 20.27it/s] 
+STAI.IO:  93%|#########3| 1836/1967 [01:29<00:06, 20.28it/s] 
+STAI.IO:  93%|#########3| 1839/1967 [01:29<00:06, 20.23it/s] 
+STAI.IO:  94%|#########3| 1842/1967 [01:29<00:06, 20.25it/s] 
+STAI.IO:  94%|#########3| 1845/1967 [01:30<00:06, 20.26it/s] 
+STAI.IO:  94%|#########3| 1848/1967 [01:30<00:05, 20.25it/s] 
+STAI.IO:  94%|#########4| 1851/1967 [01:30<00:05, 20.26it/s] 
+STAI.IO:  94%|#########4| 1854/1967 [01:30<00:05, 20.25it/s] 
+STAI.IO:  94%|#########4| 1857/1967 [01:30<00:05, 20.23it/s] 
+STAI.IO:  95%|#########4| 1860/1967 [01:30<00:05, 20.24it/s] 
+STAI.IO:  95%|#########4| 1863/1967 [01:30<00:05, 20.24it/s] 
+STAI.IO:  95%|#########4| 1866/1967 [01:31<00:04, 20.21it/s] 
+STAI.IO:  95%|#########5| 1869/1967 [01:31<00:04, 20.19it/s] 
+STAI.IO:  95%|#########5| 1872/1967 [01:31<00:04, 20.20it/s] 
+STAI.IO:  95%|#########5| 1875/1967 [01:31<00:04, 20.20it/s] 
+STAI.IO:  95%|#########5| 1878/1967 [01:31<00:04, 20.21it/s] 
+STAI.IO:  96%|#########5| 1881/1967 [01:31<00:04, 20.18it/s] 
+STAI.IO:  96%|#########5| 1884/1967 [01:32<00:04, 20.18it/s] 
+STAI.IO:  96%|#########5| 1887/1967 [01:32<00:03, 20.19it/s] 
+STAI.IO:  96%|#########6| 1890/1967 [01:32<00:03, 20.21it/s] 
+STAI.IO:  96%|#########6| 1893/1967 [01:32<00:03, 20.23it/s] 
+STAI.IO:  96%|#########6| 1896/1967 [01:32<00:03, 20.23it/s] 
+STAI.IO:  97%|#########6| 1899/1967 [01:32<00:03, 20.27it/s] 
+STAI.IO:  97%|#########6| 1902/1967 [01:32<00:03, 20.24it/s] 
+STAI.IO:  97%|#########6| 1905/1967 [01:33<00:03, 20.25it/s] 
+STAI.IO:  97%|#########7| 1908/1967 [01:33<00:02, 20.27it/s] 
+STAI.IO:  97%|#########7| 1911/1967 [01:33<00:02, 20.27it/s] 
+STAI.IO:  97%|#########7| 1914/1967 [01:33<00:02, 20.27it/s] 
+STAI.IO:  97%|#########7| 1917/1967 [01:33<00:02, 20.25it/s] 
+STAI.IO:  98%|#########7| 1920/1967 [01:33<00:02, 20.23it/s] 
+STAI.IO:  98%|#########7| 1923/1967 [01:33<00:02, 20.26it/s] 
+STAI.IO:  98%|#########7| 1926/1967 [01:34<00:02, 20.27it/s] 
+STAI.IO:  98%|#########8| 1929/1967 [01:34<00:01, 20.26it/s] 
+STAI.IO:  98%|#########8| 1932/1967 [01:34<00:01, 20.19it/s] 
+STAI.IO:  98%|#########8| 1935/1967 [01:34<00:01, 20.24it/s] 
+STAI.IO:  99%|#########8| 1938/1967 [01:34<00:01, 20.23it/s] 
+STAI.IO:  99%|#########8| 1941/1967 [01:34<00:01, 20.26it/s] 
+STAI.IO:  99%|#########8| 1944/1967 [01:34<00:01, 20.14it/s] 
+STAI.IO:  99%|#########8| 1947/1967 [01:35<00:00, 20.14it/s] 
+STAI.IO:  99%|#########9| 1950/1967 [01:35<00:00, 20.12it/s] 
+STAI.IO:  99%|#########9| 1953/1967 [01:35<00:00, 20.11it/s] 
+STAI.IO:  99%|#########9| 1956/1967 [01:35<00:00, 20.13it/s] 
+STAI.IO: 100%|#########9| 1959/1967 [01:35<00:00, 20.14it/s] 
+STAI.IO: 100%|#########9| 1962/1967 [01:35<00:00, 20.16it/s] 
+STAI.IO: 100%|#########9| 1965/1967 [01:36<00:00, 20.13it/s] 
+  ST.AI Profiling results v2.0 - "network" 
+  --------------------------------------------------------------- 
+  nb sample(s)      :   1967 
+  duration          :   0.106 ms by sample (0.103/0.109/0.001) 
+  macc              :   1600 
+  cycles/MACC       :   31.66 
+  CPU cycles        :   [50,660] 
+  used stack/heap   :   not monitored/0 bytes 
+  --------------------------------------------------------------- 
+   Inference time per node 
+   --------------------------------------------------------------------------------------- 
+   c_id    m_id   type               dur (ms)        %    cumul  CPU cycles   name 
+   --------------------------------------------------------------------------------------- 
+   0       1      DQPool (0x129)        0.106   100.0%   100.0%  [ 50,660 ]   ai_node_0 
+   --------------------------------------------------------------------------------------- 
+   total                                0.106                    [ 50,660 ] 
+   --------------------------------------------------------------------------------------- 
+   Statistic per tensor 
+   ----------------------------------------------------------------------------------- 
+   tensor   #      type[shape]:size        min      max     mean      std  name 
+   ----------------------------------------------------------------------------------- 
+   I.0      1967   f32[1,1,1,3]:12      -1.115   31.301    3.325    4.236  input_1 
+   O.0      1967   i32[1,1,1,1]:4            0        3    1.715    1.029  output_1 
+   ----------------------------------------------------------------------------------- 
+Saving validation data... 
+ output directory: C:\Users\batuh\.stm32cubemx\network_output 
+ creating C:\Users\batuh\.stm32cubemx\network_output\network_val_io.npz 
+ m_outputs_1: (1967, 1)/int32, min/max=[0, 3], mean/std=[1.715302, 1.029452], label0 
+ c_outputs_1: (1967, 1, 1, 1)/int32, min/max=[0, 3], mean/std=[1.715302, 1.029452], label0 
+Computing the metrics... 
+ Accuracy report #1 for the generated TARGET C-model 
+ ---------------------------------------------------------------------------------------------------- 
+ notes: - data type is different: r/float32 instead p/int32 
+        - p/int32 data are converted to np.float32 
+        - computed against the provided ground truth values 
+        - 1967 samples (1 items per sample) 
+  acc=n.a. rmse=0.135284826 mae=0.015251652 l2r=0.067625225 mean=0.003050 std=0.135285 nse=0.982734 cos=0.997717 
+ Accuracy report #1 for the reference model 
+ ---------------------------------------------------------------------------------------------------- 
+ notes: - data type is different: r/float32 instead p/int32 
+        - p/int32 data are converted to np.float32 
+        - computed against the provided ground truth values 
+        - 1967 samples (1 items per sample) 
+  acc=n.a. rmse=0.135284826 mae=0.015251652 l2r=0.067625225 mean=0.003050 std=0.135285 nse=0.982734 cos=0.997717 
+ Cross accuracy report #1 (reference vs C-model) 
+ ---------------------------------------------------------------------------------------------------- 
+ notes: - r/int32 data are converted to np.float32 
+        - p/int32 data are converted to np.float32 
+        - the output of the reference model is used as ground truth/reference value 
+        - 1967 samples (1 items per sample) 
+  acc=n.a. rmse=0.000000000 mae=0.000000000 l2r=0.000000000 mean=0.000000 std=0.000000 nse=1.000000 cos=1.000000 
+ Evaluation report (summary) 
+ --------------------------------------------------------------------------------------------------------------------------------------------------------- 
+ Output              acc    rmse          mae           l2r           mean       std        nse        cos        tensor 
+ --------------------------------------------------------------------------------------------------------------------------------------------------------- 
+ TARGET c-model #1   n.a.   0.135284826   0.015251652   0.067625225   0.003050   0.135285   0.982734   0.997717   'label0', 1967 x int32(1x1), m_id=[1] 
+ original model #1   n.a.   0.135284826   0.015251652   0.067625225   0.003050   0.135285   0.982734   0.997717   'label0', 1967 x int32(1x1), m_id=[1] 
+ X-cross #1          n.a.   0.000000000   0.000000000   0.000000000   0.000000   0.000000   1.000000   1.000000   'label0', 1967 x int32(1x1), m_id=[1] 
+ --------------------------------------------------------------------------------------------------------------------------------------------------------- 
+  acc  : Accuracy (class, axis=-1) 
+  rmse : Root Mean Squared Error 
+  mae  : Mean Absolute Error 
+  l2r  : L2 relative error 
+  mean : Mean error 
+  std  : Standard deviation error 
+  nse  : Nash-Sutcliffe efficiency criteria, bigger is better, best=1, range=(-inf, 1] 
+  cos  : COsine Similarity, bigger is better, best=1, range=(0, 1] 
+Creating txt report file C:\Users\batuh\.stm32cubemx\network_output\network_validate_report.txt 
+elapsed time (validate): 110.630s 
+Validation ended

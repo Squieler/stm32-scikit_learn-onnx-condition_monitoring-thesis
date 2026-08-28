@@ -1,0 +1,99 @@
+
+Analyzing model 
+C:/Users/batuh/STM32Cube/Repository//Packs/STMicroelectronics/X-CUBE-AI/10.2.1/Utilities/windows/stedgeai.exe analyze --target stm32h7 --name network -m C:/Users/batuh/OneDrive/Desktop/6 - Python/System Implementation/models/gb_model.onnx --compression none --verbosity 1 --workspace C:/Users/batuh/AppData/Local/Temp/mxAI_workspace71271408599420016528203018229433304 --output C:/Users/batuh/.stm32cubemx/network_output 
+ST Edge AI Core v2.2.0-20266 2adc00962 
+Creating c (debug) info json file C:\Users\batuh\.stm32cubemx\network_output\network_c_info.json 
+  
+ Exec/report summary (analyze) 
+ --------------------------------------------------------------------------------------------------------------- 
+ model file         :   C:\Users\batuh\OneDrive\Desktop\6 - Python\System Implementation\models\gb_model.onnx    
+ type               :   onnx                                                                                     
+ c_name             :   network                                                                                  
+ compression        :   none                                                                                     
+ options            :   allocate-inputs, allocate-outputs                                                        
+ optimization       :   balanced                                                                                 
+ target/series      :   stm32h7                                                                                  
+ workspace dir      :   C:\Users\batuh\AppData\Local\Temp\mxAI_workspace71271408599420016528203018229433304      
+ output dir         :   C:\Users\batuh\.stm32cubemx\network_output                                               
+ model_fmt          :   undefined                                                                                
+ model_name         :   gb_model                                                                                 
+ model_hash         :   0x185c41803314f03066be83bf081d9f03                                                       
+ params #           :   17,133 items (39.24 KiB)                                                                 
+ --------------------------------------------------------------------------------------------------------------- 
+ input 1/1          :   'X', f32(1x1x3), 12 Bytes, activations                                                   
+ output 1/1         :   'label0', int32(1x1), 4 Bytes, activations                                               
+ macc               :   1,600                                                                                    
+ weights (ro)       :   40,188 B (39.25 KiB) (1 segment) / -28,344(-41.4%) vs float model                        
+ activations (rw)   :   32 B (32 B) (1 segment) *                                                                
+ ram (total)        :   32 B (32 B) = 32 + 0 + 0                                                                 
+ --------------------------------------------------------------------------------------------------------------- 
+ (*) 'input'/'output' buffers are allocated in the activations buffer 
+Computing AI RT data/code size (target=stm32h7).. 
+ Model name - gb_model 
+ ------ -------------------------------- ---------------- --------------- ------- -------------- 
+ m_id   layer (original)                 oshape           param/size         macc   connected to 
+ ------ -------------------------------- ---------------- --------------- ------- -------------- 
+ 0      X ()                             [h:1,c:3] 
+ ------ -------------------------------- ---------------- --------------- ------- -------------- 
+ 1      label (TreeEnsembleClassifier)   [c:1][h:1,c:4]   17,133/40,182     1,600              X 
+ ------ -------------------------------- ---------------- --------------- ------- -------------- 
+ model: macc=1,600 weights=40,182 activations=-- io=-- 
+ Number of operations per c-layer 
+ ------- ------ -------------------------------- ------- ------------- 
+ c_id    m_id   name (type)                          #op          type 
+ ------- ------ -------------------------------- ------- ------------- 
+ 0       1      label (TreeEnsembleClassifier)     1,600   smul_f32_s8 
+ ------- ------ -------------------------------- ------- ------------- 
+ total                                             1,600 
+ Number of operation types 
+ ---------------- ------- ----------- 
+ operation type         #           % 
+ ---------------- ------- ----------- 
+ smul_f32_s8        1,600      100.0% 
+ Complexity report (model) 
+ ------ ------- ------------------------- ------------------------- ------ 
+ m_id   name    c_macc                    c_rom                     c_id 
+ ------ ------- ------------------------- ------------------------- ------ 
+ 1      label   |||||||||||||||| 100.0%   |||||||||||||||| 100.0%   [0] 
+ ------ ------- ------------------------- ------------------------- ------ 
+ macc=1,600 weights=40,188 act=32 ram_io=0 
+ Requested memory size by section - "stm32h7" target 
+ ------------------------------ ------- -------- ------- ----- 
+ module                            text   rodata    data   bss 
+ ------------------------------ ------- -------- ------- ----- 
+ NetworkRuntime1020_CM7_GCC.a     5,308        0       0     0 
+ network.o                          644        8   1,520   116 
+ network_data.o                      48       16      88     0 
+ lib (toolchain)*                   324      328       0     0 
+ ------------------------------ ------- -------- ------- ----- 
+ RT total**                       6,324      352   1,608   116 
+ ------------------------------ ------- -------- ------- ----- 
+ weights                              0   40,192       0     0 
+ activations                          0        0       0    32 
+ io                                   0        0       0     0 
+ ------------------------------ ------- -------- ------- ----- 
+ TOTAL                            6,324   40,544   1,608   148 
+ ------------------------------ ------- -------- ------- ----- 
+ *  toolchain objects (libm/libgcc*) 
+ ** RT AI runtime objects (kernels+infrastructure) 
+  Summary - "stm32h7" target 
+  --------------------------------------------------- 
+               FLASH (ro)      %*   RAM (rw)       % 
+  --------------------------------------------------- 
+  RT total          8,284   17.1%      1,724   98.2% 
+  --------------------------------------------------- 
+  TOTAL            48,476              1,756 
+  --------------------------------------------------- 
+  *  rt/total 
+Creating txt report file C:\Users\batuh\.stm32cubemx\network_output\network_analyze_report.txt 
+elapsed time (analyze): 154.306s 
+Model file:      gb_model.onnx 
+Total Flash:     48472 B (47.34 KiB) 
+    Weights:     40188 B (39.25 KiB) 
+    Library:     8284 B (8.09 KiB) 
+Total Ram:       1756 B (1.71 KiB) 
+    Activations: 32 B 
+    Library:     1724 B (1.68 KiB) 
+    Input:       12 B (included in Activations) 
+    Output:      4 B (included in Activations) 
+Done

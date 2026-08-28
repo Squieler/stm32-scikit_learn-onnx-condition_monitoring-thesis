@@ -1,0 +1,52 @@
+---> Exported model to models/rf_model.onnx
+---> Exported model to models/gb_model.onnx
+[Random Forest Model] PASSED: ONNX predictions match sklearn predictions exactly on the test set.
+[Gradient Boosting Model] PASSED: ONNX predictions match sklearn predictions exactly on the test set.
+
+# ---- Random Forest Classification Metrics ---- #
+RF train Time: 1268.33 ms
+RF prediction Time: 23.50 ms
+RF accuracy: 94.20%
+RF F1-Score: 0.9496
+RF classification report:
+               precision    recall  f1-score   support
+
+     Healthy       1.00      0.99      1.00       279
+          IR       0.84      0.99      0.91       560
+           B       0.99      0.93      0.96       564
+          OR       0.99      0.88      0.93       564
+
+    accuracy                           0.94      1967
+   macro avg       0.96      0.95      0.95      1967
+weighted avg       0.95      0.94      0.94      1967
+
+RF AUC-ROC: 0.9912
+Random Forest per-class AUC: {'Healthy': 1.0, 'IR': 0.9827, 'B': 0.9902, 'OR': 0.9921}
+Random Forest macro-average AUC: 0.9913
+
+# ---- Gradient Boosting Classification Metrics ---- #
+GB train Time: 2684.21 ms
+GB prediction Time: 7.53 ms
+GB accuracy: 94.15%
+GB F1-Score: 0.9491
+GB classification:
+               precision    recall  f1-score   support
+
+     Healthy       1.00      0.99      1.00       279
+          IR       0.84      0.98      0.91       560
+           B       0.99      0.93      0.96       564
+          OR       0.98      0.89      0.93       564
+
+    accuracy                           0.94      1967
+   macro avg       0.95      0.95      0.95      1967
+weighted avg       0.95      0.94      0.94      1967
+
+GB AUC-ROC: 0.9911
+Gradient Boosting per-class AUC: {'Healthy': 1.0, 'IR': 0.9827, 'B': 0.9897, 'OR': 0.9919}
+Gradient Boosting macro-average AUC: 0.9912
+
+
+
+# ---- FCBF Results ---- #
+Selected Features: ['Peak to Peak']
+Dropped Features: ['Minimum', 'Peak']
