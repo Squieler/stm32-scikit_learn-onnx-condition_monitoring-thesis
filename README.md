@@ -15,21 +15,24 @@
 
 ---
 
-## Summary & Abstract
+## 📌 Summary & Abstract
 
-Rolling element bearings are mission-critical components in industrial automation, turbomachinery, electric motors, and precision robotics. Unexpected bearing failure accounts for a substantial fraction of rotating machinery downtime, posing severe operational costs and safety hazards. While conventional condition monitoring relies heavily on frequency-domain transformations (such as the Fast Fourier Transform / FFT) that demand substantial computational throughput, cache, and memory buffers, this project designs and validates an **ultra-compact, low-latency, on-the-edge machine learning framework** that classifies bearing degradation states entirely from **statistical time-domain features** directly on a resource-constrained microcontroller.
+Unexpected bearing failure remains a primary driver of rotating machinery downtime across industrial automation and turbomachinery. While conventional predictive maintenance relies on computationally expensive frequency-domain transformations (e.g., FFT) that drain cache and memory buffers, this project implements an ultra-compact, low-latency machine learning framework directly on a resource-constrained microcontroller. By isolating statistical time-domain features, the pipeline eliminates the need for heavy DSP overhead.
 
-Using high-frequency vibration accelerometer data (48 kHz) from the **Case Western Reserve University (CWRU)** bearing data center across varying motor loads (1 HP, 2 HP, 3 HP) and fault dimensions (0.007" and 0.021"), the system performs:
-1. **Real-time Sliding Window (SW) segmentation** (2048 samples, 50% overlap).
-2. **Time-domain statistical feature extraction** (evaluating 11 candidate metrics).
-3. **Information-theoretic and impurity-based feature selection** via **Fast Correlation-Based Filter (FCBF)** and **Mean Decrease Impurity (MDI)** to eliminate multi-collinearity and minimize edge MCU computation.
-4. **Optimized Ensemble Classification** using **Gradient Boosting (GB)** and **Random Forest (RF)** models converted to **ONNX** format.
-5. **On-target embedded deployment** on an **STM32 Nucleo-H753ZI (ARM Cortex-M7 @ 480 MHz)** using **ST Edge AI / X-CUBE-AI v10.2.1**.
-6. **Hardware-in-the-Loop (HIL) closed-loop validation** using a custom Python GUI communicating over USB CDC protocol, verifying 100% decision and probability parity with the PC simulation baseline.
+Utilizing 48 kHz vibration accelerometer data from the Case Western Reserve University (CWRU) bearing data center (covering 1 HP, 2 HP, and 3 HP loads with 0.007" and 0.021" fault dimensions), the embedded pipeline executes:
+
+* **Real-time Sliding Window (SW) segmentation** utilizing 2048 samples with a 50% overlap.
+* **Time-domain statistical feature extraction** evaluating 11 distinct mathematical metrics.
+* **Rigorous feature selection** via Mean Decrease Impurity (MDI) and Fast Correlation-Based Filter (FCBF) to strip multi-collinearity and strictly minimize the MCU's arithmetic load.
+* **Optimized Ensemble Classification** deploying Gradient Boosting (GB) and Random Forest (RF) architectures, exported to ONNX format.
+* **Bare-metal target deployment** on an STM32 Nucleo-H753ZI (ARM Cortex-M7 @ 480 MHz) using ST Edge AI / X-CUBE-AI v10.2.1.
+* **Hardware-in-the-Loop (HIL) closed-loop validation** via a custom Python GUI over USB CDC protocol, ensuring 100% deterministic parity with the PC baseline.
 
 ---
 
-## Results & Embedded Benchmarks
+## 🚀 Results & Embedded Benchmarks
+
+The following benchmarks demonstrate the system's viability for strict real-time industrial deployment:
 
 | Metric | PC Python Baseline | ST Edge AI Host Validation | On-Target STM32H753ZI DUT (HIL) |
 | :--- | :--- | :--- | :--- |
@@ -45,9 +48,9 @@ Using high-frequency vibration accelerometer data (48 kHz) from the **Case Weste
 
 ---
 
-## System Architecture & Workflow
+## 📐 System Architecture & Workflow
 
-The end-to-end framework bridges offline data processing, training, and model compression with deterministic online embedded execution.
+The architecture cleanly decouples offline high-level synthesis from deterministic, real-time embedded execution.
 
 ![Proposed Approach Overview](diagrams/01_system_architecture/proposed_approach_flowchart.svg)
 
@@ -66,32 +69,33 @@ flowchart LR
 
 ---
 
-## Dataset & Preprocessing
+## 🔬 Dataset & Preprocessing
 
-The experiments utilize the **Case Western Reserve University (CWRU) Bearing Data Center** benchmark dataset, acquired using an accelerometer positioned at the drive end (DE) housing at a **48 kHz** sampling frequency.
+The system processes a 48 kHz drive-end (DE) accelerometer signal from the CWRU benchmark dataset.
 
 ![CWRU Experimental Setup](assets/hardware/cwru_experimental_setup.jpeg)
 
 ### Fault Categories & Motor Operating Conditions
-The classification pipeline identifies 4 primary health states across varying defect severities and motor horsepower ratings:
+The classification pipeline identifies 4 distinct mechanical states:
+
 * **Healthy (Normal Baseline):** Recorded under 1 HP, 2 HP, and 3 HP loads.
-* **Inner Race Fault (IR):** Defect diameters of 0.007" and 0.021" under 1 HP, 2 HP, and 3 HP loads.
-* **Ball / Rolling Element Fault (B):** Defect diameters of 0.007" and 0.021" under 1 HP, 2 HP, and 3 HP loads.
-* **Outer Race Fault (OR):** Defect diameters of 0.007" and 0.021" (at 6 o'clock centered load zone, with 3 and 12 o'clock orthogonal validation points).
+* **Inner Race Fault (IR):** 0.007" and 0.021" defects across all loads.
+* **Ball / Rolling Element Fault (B):** 0.007" and 0.021" defects across all loads.
+* **Outer Race Fault (OR):** 0.007" and 0.021" defects at orthogonal load zones (3, 6, and 12 o'clock).
 
 ![Sample Vibration Signals](assets/signals_and_workflow/sample_vibration_signals.svg)
 
 ### Sliding Window (SW) Technique
-Continuous time-series signals are divided into discrete windows of **$N = 2048$ samples** with a **50% overlap ($M = 1024$ samples step size)**. This preserves transient impact phenomena caused by rolling elements passing over localized surface defects.
+To capture transient physical impact dynamics without overflowing MCU memory, continuous signals are chunked into discrete windows of **$N = 2048$ samples** with a **50% overlap ($M = 1024$ samples step size)**.
 
 ![Sliding Window Technique](assets/signals_and_workflow/sliding_window_technique.png)
 
 ---
 
-## Time-Domain Feature Extraction & Selection
+## 📊 Time-Domain Feature Extraction & Selection
 
 ### 11 Candidate Statistical Features
-To bypass computationally intensive spectral analysis (FFT/Wavelets) on the microcontroller, 11 time-domain mathematical metrics were extracted:
+To circumvent spectral transformation constraints on edge devices, 11 primary statistical metrics were initially calculated:
 
 $$\text{Maximum } (x_{\max}), \quad \text{Minimum } (x_{\min}), \quad \text{Mean } (\bar{x}), \quad \text{Peak-to-Peak } (x_{p-p}), \quad \text{Variance } (\sigma^2)$$
 
@@ -100,7 +104,7 @@ $$\text{Peak } (|x|_{\max}), \quad \text{Standard Deviation } (\sigma), \quad \t
 ![Feature Extraction Flowchart](diagrams/02_ml_methodology/02_feature_extraction_flowchart.svg)
 
 ### Feature Selection Case Studies: MDI vs. FCBF
-To identify redundant collinear features and minimize microcontroller arithmetic load, **Mean Decrease Impurity (MDI)** and the **Fast Correlation-Based Filter (FCBF)** algorithm (based on Symmetrical Uncertainty with 10 discretization bins and threshold $\delta = 0.1$) were evaluated across four structured cases:
+To strip computational redundancy, feature subsets were evaluated using Mean Decrease Impurity (MDI) and Fast Correlation-Based Filter (FCBF) algorithms (10 discretization bins, threshold $\delta = 0.1$):
 
 | Case | Selection Method | Features Included | RF Accuracy | GB Accuracy | GB Inference Time | GB Model Size (Flash) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -110,16 +114,17 @@ To identify redundant collinear features and minimize microcontroller arithmetic
 | **Case 3 (Optimal)** | **FCBF (3 Features)** | **$x_{p-p}$ (Peak-to-Peak), $\kappa$ (Kurtosis), $\gamma_1$ (Skewness)** | **98.58%** | **98.58%** | **0.213 ms** | **61 KB** |
 | **Case 4** | MDI + FCBF Hybrid | $x_{p-p}, x_{\text{peak}}, \kappa, \gamma_1$ | 98.73% | 98.47% | 0.212 ms | 60 KB |
 
-> **Conclusion on Feature Selection:** **Case 3 (FCBF with 3 features: Peak-to-Peak, Kurtosis, Skewness)** was selected. It discards 8 redundant features, preserves 98.6%+ classification accuracy, and cuts embedded feature calculation latency significantly.
+> **Conclusion on Feature Selection:** **Case 3 (FCBF with 3 features: Peak-to-Peak, Kurtosis, Skewness)** proved optimal. This subset discards 8 redundant features while preserving 98.6%+ classification accuracy, drastically slashing the instruction cycle count required for real-time inference.
 
 ---
 
 ## ⚙️ Hyperparameter Optimization & Model Selection
 
-Gradient Boosting was tuned systematically to balance on-chip flash consumption against diagnostic accuracy:
-* **Tree Depth (`max_depth = 3`):** Selected because increasing depth beyond 3 grew the ONNX model from 1.8 MB to 10.9 MB without accuracy gain.
-* **Learning Rate (`learning_rate = 0.2`):** Yielded rapid convergence with robust generalization.
-* **Number of Estimators (`n_estimators = 50`):** Achieved **98.63% accuracy** while cutting model size by **50.46% (from 218 KB down to 108 KB ONNX / 30 KB C-Array)** and cutting inference time on the MCU by **50.87% (0.106 ms)**.
+Gradient Boosting parameters were explicitly tuned to aggressively restrict on-chip flash consumption:
+
+* **Tree Depth (`max_depth = 3`):** Preventing exponential flash inflation (depths $>3$ expanded the ONNX model to 10.9 MB without accuracy returns).
+* **Number of Estimators (`n_estimators = 50`):** Retained **98.63% accuracy** while compressing the model footprint by **50.46% (down to a 30 KB C-Array)** and cutting MCU inference time by **50.87% (0.106 ms)**.
+* **Learning Rate (`learning_rate = 0.2`):** Ensured stable, rapid convergence.
 
 ### Confusion Matrix and ROC Curves (Optimized Gradient Boosting)
 
@@ -145,21 +150,22 @@ Macro-average ROC-AUC: 0.9996 (Healthy: 1.00, IR: 0.9995, B: 0.9990, OR: 0.9999)
 
 ---
 
-## Embedded Firmware & STM32 Deployment
+## 💻 Embedded Firmware & STM32 Deployment
 
-The optimized model was converted to ONNX via `skl2onnx` and compiled into target C-code using **STMicroelectronics X-CUBE-AI (ST Edge AI Core v10.2.1)**.
+The compiled ONNX topology was parsed and translated into target C-code using **STMicroelectronics X-CUBE-AI (ST Edge AI Core v10.2.1)**.
 
 ![STM32 Nucleo-H753ZI Board](assets/hardware/stm32_nucleo_h753zi_board.jpg)
 
 ### Target Hardware Architecture
-* **Microcontroller:** STM32H753ZI (ARM 32-bit Cortex-M7 with double-precision FPU, DSP instructions, 2 MB Dual-Bank Flash, 1 MB RAM, running at **480 MHz**).
+
+* **Microcontroller:** STM32H753ZI (ARM 32-bit Cortex-M7, Double-precision FPU, DSP instructions, 2 MB Dual-Bank Flash, 1 MB RAM, running at **480 MHz**).
 * **Development Board:** NUCLEO-H753ZI.
-* **Peripherals Used:** USB CDC (Full Speed Virtual COM Port @ 115200 baud), DMA, Ring Buffers for real-time sample ingestion.
+* **Peripherals Used:** USB CDC (Full Speed Virtual COM Port @ 115200 baud), DMA, and Ring Buffers for real-time sample ingestion.
 
 ![Embedded Implementation Flowchart](diagrams/03_embedded_methodology/05_embedded_implementation_flowchart.svg)
 
 ### Embedded Feature Extraction Routine (`main.c`)
-Real-time feature extraction runs natively in ANSI C using efficient single-pass accumulators and power moments:
+Feature extraction is executed natively via ANSI C, utilizing highly efficient single-pass accumulators and power moments to bypass dynamic memory allocation:
 
 ```c
 void extract_features(const float *windowPtr, float *out_features) {
@@ -205,16 +211,17 @@ void extract_features(const float *windowPtr, float *out_features) {
 
 ---
 
-## Hardware-in-the-Loop (HIL) Validation Bench
+## 🔁 Hardware-in-the-Loop (HIL) Validation Bench
 
-To rigorously prove that quantization and embedded C numerical implementations match the floating-point PC simulation exactly, a dedicated **Hardware-in-the-Loop (HIL)** validation testbench was designed.
+To physically prove precision parity between PC floating-point calculations and MCU quantization, a dedicated **Hardware-in-the-Loop (HIL)** pipeline was engineered.
 
 ![HIL GUI Interface](assets/hil_testing/hil_validation_gui_screenshot.png)
 
 ### Communication Protocol Design
-1. **Synchronization Handshake:** PC sends `0xFE 0xFE` sync command; STM32 responds with `0xFD 0xFD` acknowledgement.
-2. **Chunked Streaming:** The 2048 float window ($2048 \times 4\text{ bytes} = 8192\text{ bytes}$) is packetized into **64-byte chunks** to fit native USB 2.0 Full-Speed endpoints.
-3. **Inference & Return:** STM32 buffers the incoming stream in a ring buffer, computes the 3 statistical features, runs `ai_network_run()`, and responds with header `0xAA 0xAA`, class index (0–3), and softmax probability distributions.
+
+* **Synchronization Handshake:** PC triggers a `0xFE 0xFE` sync command; the STM32 acknowledges with `0xFD 0xFD`.
+* **Chunked Streaming:** The $2048 \times 4\text{ bytes} = 8192\text{ bytes}$ float window is packetized in strict **64-byte chunks** to saturate the USB 2.0 Full-Speed endpoints.
+* **Inference & Return:** The MCU buffers the stream, computes the 3 statistical features, executes `ai_network_run()`, and responds with the header `0xAA 0xAA`, class index (0–3), and softmax probability distributions.
 
 <p align="center">
   <img src="assets/hil_testing/hil_dut_confusion_matrix.svg" alt="HIL Confusion Matrix" width="48%" />
@@ -259,7 +266,7 @@ HIL On-Device Verification Results:
 │   ├── test_mcu.py                            # CLI-based HIL validation runner
 │   ├── models/                                # Exported ONNX models (gb_model.onnx, rf_model.onnx)
 │   ├── test/                                  # Preprocessed test sets (raw CSVs and labels)
-│   ├── plots/                                 # Generated evaluation figures
+│   └── plots/                                 # Generated evaluation figures
 └── firmware/                                  # Embedded C STM32 Firmware Project
     └── STM32H753ZI_CWRU_Embedded_ML/
         ├── Core/                              # main.c, ringbuffer.c, extract_features()
