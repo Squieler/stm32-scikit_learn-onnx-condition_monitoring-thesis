@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Ignore vendored STM32 libraries and generated X-CUBE-AI code in GitHub language stats
+firmware/**/Drivers/** linguist-vendored
+firmware/**/Middlewares/** linguist-vendored
+firmware/**/X-CUBE-AI/** linguist-generated=true
