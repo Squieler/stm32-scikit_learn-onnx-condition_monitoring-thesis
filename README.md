@@ -81,8 +81,8 @@ The classification pipeline identifies 4 distinct mechanical states:
 * **Healthy (Normal Baseline):** Recorded under 1 HP, 2 HP, and 3 HP loads.
 * **Inner Race Fault (IR):** 0.007" and 0.021" defects across all loads.
 * **Ball / Rolling Element Fault (B):** 0.007" and 0.021" defects across all loads.
-* **Outer Race Fault (OR):** 0.007" and 0.021" defects at orthogonal load zones (3, 6, and 12 o'clock).
-
+* **Outer Race Fault (OR):** 0.007" and 0.021" defects at the 6 o'clock (centered) load zone across 1 HP, 2 HP, and 3 HP loads.
+    
 ![Sample Vibration Signals](assets/signals_and_workflow/sample_vibration_signals.svg)
 
 ### Sliding Window (SW) Technique
